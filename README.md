@@ -322,7 +322,7 @@ Structured JSON logs to stdout. `/health/ready` checks database, queue and stora
 <div align="center">
 <br>
 
-**Md. Asif Hossain** · East West University, Dhaka
+**Nabil Subhan** · East West University, Dhaka
 <br>
 
 
