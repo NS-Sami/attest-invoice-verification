@@ -1,0 +1,83 @@
+{
+  "unreadable": false,
+  "reason": null,
+  "vendor_name": {
+    "value": "Ferrara Componenti S.r.l.",
+    "source_snippet": "Ferrara Componenti S.r.l."
+  },
+  "vendor_address": {
+    "value": "Via Emilia 214, 40068 Bologna, Italia",
+    "source_snippet": "Via Emilia 214, 40068 Bologna, Italia"
+  },
+  "vendor_tax_id": {
+    "value": "IT03847120372",
+    "source_snippet": "Tax ID IT03847120372"
+  },
+  "vendor_bank_account": {
+    "value": null,
+    "source_snippet": null
+  },
+  "invoice_number": {
+    "value": "FC-2026-00731",
+    "source_snippet": "Invoice No. FC-2026-00731"
+  },
+  "purchase_order_number": {
+    "value": null,
+    "source_snippet": null
+  },
+  "issue_date": {
+    "value": "05 Feb 2026",
+    "source_snippet": "Date Issued 05 Feb 2026"
+  },
+  "due_date": {
+    "value": "06 Apr 2026",
+    "source_snippet": "Payment Due 06 Apr 2026"
+  },
+  "currency": {
+    "value": "€",
+    "source_snippet": "Total Due €"
+  },
+  "subtotal": {
+    "value": "2.815,00",
+    "source_snippet": "Subtotal 2.815,00"
+  },
+  "tax_amount": {
+    "value": "619,30",
+    "source_snippet": "VAT 22.00% 619,30"
+  },
+  "discount_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "shipping_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "total_amount": {
+    "value": "3.434,30",
+    "source_snippet": "Total Due 3.434,30"
+  },
+  "line_items": [
+    {
+      "description": "Guarnizione in gomma NBR 45mm",
+      "quantity": "800",
+      "unit_price": "1,94",
+      "amount": "1.552,00",
+      "source_snippet": "Guarnizione in gomma NBR 45mm 800 1,94 1.552,00"
+    },
+    {
+      "description": "Cuscinetto radiale 6205-2RS",
+      "quantity": "150",
+      "unit_price": "6,82",
+      "amount": "1.023,00",
+      "source_snippet": "Cuscinetto radiale 6205-2RS 150 6,82 1.023,00"
+    },
+    {
+      "description": "Trasporto e imballaggio",
+      "quantity": "1",
+      "unit_price": "240,00",
+      "amount": "240,00",
+      "source_snippet": "Trasporto e imballaggio 1 240,00 240,00"
+    }
+  ]
+}

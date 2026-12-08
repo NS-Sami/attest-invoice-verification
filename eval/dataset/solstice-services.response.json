@@ -1,0 +1,83 @@
+{
+  "unreadable": false,
+  "reason": null,
+  "vendor_name": {
+    "value": "Solstice Data Services",
+    "source_snippet": "Solstice Data Services"
+  },
+  "vendor_address": {
+    "value": "600 Congress Avenue, Austin TX 78701",
+    "source_snippet": "600 Congress Avenue, Austin TX 78701"
+  },
+  "vendor_tax_id": {
+    "value": null,
+    "source_snippet": null
+  },
+  "vendor_bank_account": {
+    "value": null,
+    "source_snippet": null
+  },
+  "invoice_number": {
+    "value": "SDS-INV-20260119",
+    "source_snippet": "Invoice No. SDS-INV-20260119"
+  },
+  "purchase_order_number": {
+    "value": null,
+    "source_snippet": null
+  },
+  "issue_date": {
+    "value": "19 Jan 2026",
+    "source_snippet": "Date Issued 19 Jan 2026"
+  },
+  "due_date": {
+    "value": "18 Feb 2026",
+    "source_snippet": "Payment Due 18 Feb 2026"
+  },
+  "currency": {
+    "value": "$",
+    "source_snippet": "Total Due $"
+  },
+  "subtotal": {
+    "value": "25,500.00",
+    "source_snippet": "Subtotal 25,500.00"
+  },
+  "tax_amount": {
+    "value": "2,103.75",
+    "source_snippet": "VAT 8.2500% 2,103.75"
+  },
+  "discount_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "shipping_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "total_amount": {
+    "value": "27,603.75",
+    "source_snippet": "Total Due 27,603.75"
+  },
+  "line_items": [
+    {
+      "description": "Platform subscription — Q1",
+      "quantity": "1",
+      "unit_price": "14,500.00",
+      "amount": "14,500.00",
+      "source_snippet": "Platform subscription — Q1 1 14,500.00 14,500.00"
+    },
+    {
+      "description": "Additional seats (per seat)",
+      "quantity": "35",
+      "unit_price": "120.00",
+      "amount": "4,200.00",
+      "source_snippet": "Additional seats (per seat) 35 120.00 4,200.00"
+    },
+    {
+      "description": "Onboarding and migration",
+      "quantity": "1",
+      "unit_price": "6,800.00",
+      "amount": "6,800.00",
+      "source_snippet": "Onboarding and migration 1 6,800.00 6,800.00"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "doc_type": "invoice",
+  "currency_iso": "GBP",
+  "fields": {
+    "vendor_name": "Quayside Print Works",
+    "vendor_address": "8 Harbour Lane, Bristol BS1 4RN",
+    "vendor_tax_id": null,
+    "vendor_bank_account": null,
+    "invoice_number": "QPW-1187",
+    "purchase_order_number": null,
+    "issue_date": "26 Mar 2026",
+    "due_date": "09 Apr 2026",
+    "currency": "£",
+    "subtotal": "1,065.00",
+    "tax_amount": "213.00",
+    "discount_amount": null,
+    "shipping_amount": null,
+    "total_amount": "1,278.00"
+  },
+  "line_items": [
+    {
+      "description": "Litho print — 5000 A5 flyers",
+      "quantity": "1",
+      "unit_price": "640.00",
+      "amount": "640.00"
+    },
+    {
+      "description": "Folded leaflets — 2000",
+      "quantity": "1",
+      "unit_price": "380.00",
+      "amount": "380.00"
+    },
+    {
+      "description": "Delivery",
+      "quantity": "1",
+      "unit_price": "45.00",
+      "amount": "45.00"
+    }
+  ],
+  "page_count": 1,
+  "scanned": false,
+  "injected_errors": []
+}

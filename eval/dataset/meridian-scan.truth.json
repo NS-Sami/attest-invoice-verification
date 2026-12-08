@@ -1,0 +1,43 @@
+{
+  "doc_type": "invoice",
+  "currency_iso": "EUR",
+  "fields": {
+    "vendor_name": "Meridian Supply Partners",
+    "vendor_address": "Postbus 1182, 1000 BD Amsterdam",
+    "vendor_tax_id": "NL812947201B01",
+    "vendor_bank_account": null,
+    "invoice_number": "MSP/2026/0087",
+    "purchase_order_number": null,
+    "issue_date": "22 Jan 2026",
+    "due_date": "21 Feb 2026",
+    "currency": "€",
+    "subtotal": "2.694,30",
+    "tax_amount": "565,80",
+    "discount_amount": null,
+    "shipping_amount": null,
+    "total_amount": "3.260,10"
+  },
+  "line_items": [
+    {
+      "description": "Corrugated packaging, 600x400",
+      "quantity": "450",
+      "unit_price": "2,35",
+      "amount": "1.057,50"
+    },
+    {
+      "description": "Pallet wrap, 500mm heavy duty",
+      "quantity": "60",
+      "unit_price": "14,80",
+      "amount": "888,00"
+    },
+    {
+      "description": "Adhesive label roll, 1000ct",
+      "quantity": "24",
+      "unit_price": "31,20",
+      "amount": "748,80"
+    }
+  ],
+  "page_count": 1,
+  "scanned": true,
+  "injected_errors": []
+}

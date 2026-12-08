@@ -1,0 +1,31 @@
+{
+  "doc_type": "invoice",
+  "currency_iso": "USD",
+  "fields": {
+    "vendor_name": "Pinecrest Facilities",
+    "vendor_address": "19 Alder Way, Portland OR 97209",
+    "vendor_tax_id": null,
+    "vendor_bank_account": null,
+    "invoice_number": "PF-5510",
+    "purchase_order_number": null,
+    "issue_date": "09 Jan 2026",
+    "due_date": "24 Jan 2026",
+    "currency": "$",
+    "subtotal": "2,850.00",
+    "tax_amount": null,
+    "discount_amount": null,
+    "shipping_amount": null,
+    "total_amount": "2,850.00"
+  },
+  "line_items": [
+    {
+      "description": "Monthly cleaning contract — January",
+      "quantity": "1",
+      "unit_price": "2,850.00",
+      "amount": "2,850.00"
+    }
+  ],
+  "page_count": 1,
+  "scanned": false,
+  "injected_errors": []
+}

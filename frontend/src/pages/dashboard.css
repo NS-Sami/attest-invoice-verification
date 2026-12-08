@@ -1,0 +1,171 @@
+/* Dashboard. */
+
+.dash__actions {
+  display: flex;
+  gap: var(--s2);
+}
+
+/* ── figures ─────────────────────────────────────────────────────────────── */
+
+/* One horizontal strip with vertical hairlines. Deliberately not four cards:
+ * that is the template answer, and these numbers are small and factual. */
+.figures {
+  display: flex;
+  background: var(--panel);
+  border: 1px solid var(--rule-hair);
+  border-radius: var(--r-md);
+  margin-bottom: var(--s5);
+}
+
+.figures__item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s1);
+  padding: var(--s3) var(--s4);
+  border-right: 1px solid var(--rule-hair);
+}
+
+.figures__item:last-child {
+  border-right: 0;
+}
+
+.figures__value {
+  font-family: var(--font-data);
+  font-variant-numeric: tabular-nums;
+  font-size: var(--t-lg);
+  font-weight: 500;
+  color: var(--ink);
+  text-align: left;
+}
+
+.figures__aside {
+  font-size: var(--t-sm);
+  color: var(--ink-muted);
+  font-weight: 400;
+}
+
+/* ── filters ─────────────────────────────────────────────────────────────── */
+
+.filters {
+  display: grid;
+  grid-template-columns: 180px 220px 1fr;
+  gap: var(--s2);
+  margin-bottom: var(--s4);
+}
+
+/* ── ledger table ────────────────────────────────────────────────────────── */
+
+.ledger {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--panel);
+  border: 1px solid var(--rule-hair);
+  border-radius: var(--r-md);
+  overflow: hidden;
+}
+
+.ledger thead th {
+  padding: var(--s2) var(--s3);
+  text-align: left;
+  font-size: var(--t-micro);
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  font-weight: 600;
+  color: var(--ink-muted);
+  border-bottom: 1px solid var(--rule);
+  white-space: nowrap;
+}
+
+/* Hairline rules between rows, no zebra striping. */
+.ledger__row {
+  height: var(--s6);
+  cursor: pointer;
+  border-bottom: 1px solid var(--rule-hair);
+}
+
+.ledger__row:last-child {
+  border-bottom: 0;
+}
+
+.ledger__row:hover {
+  background: var(--sunken);
+}
+
+.ledger td {
+  padding: var(--s2) var(--s3);
+  font-size: var(--t-sm);
+  color: var(--ink-body);
+  white-space: nowrap;
+}
+
+.ledger__select {
+  position: relative;
+  width: 40px;
+  padding-left: var(--s4) !important;
+}
+
+.ledger__select .margin-bar {
+  top: 6px;
+  bottom: 6px;
+}
+
+.ledger__vendor {
+  color: var(--ink);
+  font-weight: 500;
+  max-width: 260px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ledger__dup {
+  font-size: var(--t-micro);
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--queried);
+  font-weight: 600;
+}
+
+.ledger__ref,
+.ledger__date {
+  color: var(--ink-muted);
+  font-size: var(--t-sm);
+}
+
+/* Figures right-align in tabular numerals. Non-negotiable. */
+.ledger__num {
+  text-align: right;
+  font-family: var(--font-data);
+  font-variant-numeric: tabular-nums;
+}
+
+.ledger__status {
+  font-weight: 500;
+  color: var(--ink-muted);
+}
+
+.ledger__status[data-state="verified"] {
+  color: var(--verified);
+}
+
+.ledger__status[data-state="queried"] {
+  color: var(--queried);
+}
+
+.ledger__status[data-state="violated"] {
+  color: var(--violated);
+}
+
+@media (max-width: 1024px) {
+  .filters {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .figures {
+    flex-wrap: wrap;
+  }
+
+  .figures__item {
+    flex: 1 1 50%;
+  }
+}

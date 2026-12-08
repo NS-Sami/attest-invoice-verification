@@ -1,0 +1,83 @@
+{
+  "unreadable": false,
+  "reason": null,
+  "vendor_name": {
+    "value": "Quayside Print Works",
+    "source_snippet": "Quayside Print Works"
+  },
+  "vendor_address": {
+    "value": "8 Harbour Lane, Bristol BS1 4RN",
+    "source_snippet": "8 Harbour Lane, Bristol BS1 4RN"
+  },
+  "vendor_tax_id": {
+    "value": null,
+    "source_snippet": null
+  },
+  "vendor_bank_account": {
+    "value": null,
+    "source_snippet": null
+  },
+  "invoice_number": {
+    "value": "QPW-1187",
+    "source_snippet": "Invoice No. QPW-1187"
+  },
+  "purchase_order_number": {
+    "value": null,
+    "source_snippet": null
+  },
+  "issue_date": {
+    "value": "26 Mar 2026",
+    "source_snippet": "Date Issued 26 Mar 2026"
+  },
+  "due_date": {
+    "value": "09 Apr 2026",
+    "source_snippet": "Payment Due 09 Apr 2026"
+  },
+  "currency": {
+    "value": "£",
+    "source_snippet": "Total Due £"
+  },
+  "subtotal": {
+    "value": "1,065.00",
+    "source_snippet": "Subtotal 1,065.00"
+  },
+  "tax_amount": {
+    "value": "213.00",
+    "source_snippet": "VAT 20.00% 213.00"
+  },
+  "discount_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "shipping_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "total_amount": {
+    "value": "1,278.00",
+    "source_snippet": "Total Due 1,278.00"
+  },
+  "line_items": [
+    {
+      "description": "Litho print — 5000 A5 flyers",
+      "quantity": "1",
+      "unit_price": "640.00",
+      "amount": "640.00",
+      "source_snippet": "Litho print — 5000 A5 flyers 1 640.00 640.00"
+    },
+    {
+      "description": "Folded leaflets — 2000",
+      "quantity": "1",
+      "unit_price": "380.00",
+      "amount": "380.00",
+      "source_snippet": "Folded leaflets — 2000 1 380.00 380.00"
+    },
+    {
+      "description": "Delivery",
+      "quantity": "1",
+      "unit_price": "45.00",
+      "amount": "45.00",
+      "source_snippet": "Delivery 1 45.00 45.00"
+    }
+  ]
+}

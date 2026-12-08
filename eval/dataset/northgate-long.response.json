@@ -1,0 +1,167 @@
+{
+  "unreadable": false,
+  "reason": null,
+  "vendor_name": {
+    "value": "Northgate Industrial",
+    "source_snippet": "Northgate Industrial"
+  },
+  "vendor_address": {
+    "value": "Unit 7, Ashford Trade Park, Manchester M17 1WA",
+    "source_snippet": "Unit 7, Ashford Trade Park, Manchester M17 1WA"
+  },
+  "vendor_tax_id": {
+    "value": null,
+    "source_snippet": null
+  },
+  "vendor_bank_account": {
+    "value": null,
+    "source_snippet": null
+  },
+  "invoice_number": {
+    "value": "NG-77412",
+    "source_snippet": "Invoice No. NG-77412"
+  },
+  "purchase_order_number": {
+    "value": null,
+    "source_snippet": null
+  },
+  "issue_date": {
+    "value": "30 Mar 2026",
+    "source_snippet": "Date Issued 30 Mar 2026"
+  },
+  "due_date": {
+    "value": "29 Apr 2026",
+    "source_snippet": "Payment Due 29 Apr 2026"
+  },
+  "currency": {
+    "value": "£",
+    "source_snippet": "Total Due £"
+  },
+  "subtotal": {
+    "value": "27,124.00",
+    "source_snippet": "Subtotal 27,124.00"
+  },
+  "tax_amount": {
+    "value": "5,424.80",
+    "source_snippet": "VAT 20.00% 5,424.80"
+  },
+  "discount_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "shipping_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "total_amount": {
+    "value": "32,548.80",
+    "source_snippet": "Total Due 32,548.80"
+  },
+  "line_items": [
+    {
+      "description": "Component batch A-1200",
+      "quantity": "4",
+      "unit_price": "31.50",
+      "amount": "126.00",
+      "source_snippet": "Component batch A-1200 4 31.50 126.00"
+    },
+    {
+      "description": "Component batch B-1237",
+      "quantity": "5",
+      "unit_price": "43.90",
+      "amount": "219.50",
+      "source_snippet": "Component batch B-1237 5 43.90 219.50"
+    },
+    {
+      "description": "Component batch C-1274",
+      "quantity": "6",
+      "unit_price": "56.30",
+      "amount": "337.80",
+      "source_snippet": "Component batch C-1274 6 56.30 337.80"
+    },
+    {
+      "description": "Component batch D-1311",
+      "quantity": "7",
+      "unit_price": "68.70",
+      "amount": "480.90",
+      "source_snippet": "Component batch D-1311 7 68.70 480.90"
+    },
+    {
+      "description": "Component batch E-1348",
+      "quantity": "8",
+      "unit_price": "81.10",
+      "amount": "648.80",
+      "source_snippet": "Component batch E-1348 8 81.10 648.80"
+    },
+    {
+      "description": "Component batch F-1385",
+      "quantity": "9",
+      "unit_price": "93.50",
+      "amount": "841.50",
+      "source_snippet": "Component batch F-1385 9 93.50 841.50"
+    },
+    {
+      "description": "Component batch G-1422",
+      "quantity": "10",
+      "unit_price": "105.90",
+      "amount": "1,059.00",
+      "source_snippet": "Component batch G-1422 10 105.90 1,059.00"
+    },
+    {
+      "description": "Component batch H-1459",
+      "quantity": "11",
+      "unit_price": "118.30",
+      "amount": "1,301.30",
+      "source_snippet": "Component batch H-1459 11 118.30 1,301.30"
+    },
+    {
+      "description": "Component batch I-1496",
+      "quantity": "12",
+      "unit_price": "130.70",
+      "amount": "1,568.40",
+      "source_snippet": "Component batch I-1496 12 130.70 1,568.40"
+    },
+    {
+      "description": "Component batch K-1570",
+      "quantity": "14",
+      "unit_price": "155.50",
+      "amount": "2,177.00",
+      "source_snippet": "Component batch K-1570 14 155.50 2,177.00"
+    },
+    {
+      "description": "Component batch L-1607",
+      "quantity": "15",
+      "unit_price": "167.90",
+      "amount": "2,518.50",
+      "source_snippet": "Component batch L-1607 15 167.90 2,518.50"
+    },
+    {
+      "description": "Component batch M-1644",
+      "quantity": "16",
+      "unit_price": "180.30",
+      "amount": "2,884.80",
+      "source_snippet": "Component batch M-1644 16 180.30 2,884.80"
+    },
+    {
+      "description": "Component batch N-1681",
+      "quantity": "17",
+      "unit_price": "192.70",
+      "amount": "3,275.90",
+      "source_snippet": "Component batch N-1681 17 192.70 3,275.90"
+    },
+    {
+      "description": "Component batch O-1718",
+      "quantity": "18",
+      "unit_price": "205.10",
+      "amount": "3,691.80",
+      "source_snippet": "Component batch O-1718 18 205.10 3,691.80"
+    },
+    {
+      "description": "Component batch P-1755",
+      "quantity": "19",
+      "unit_price": "217.50",
+      "amount": "4,132.50",
+      "source_snippet": "Component batch P-1755 19 217.50 4,132.50"
+    }
+  ]
+}

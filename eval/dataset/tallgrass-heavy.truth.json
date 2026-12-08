@@ -1,0 +1,74 @@
+{
+  "doc_type": "invoice",
+  "currency_iso": "USD",
+  "fields": {
+    "vendor_name": "Tallgrass Equipment Rental",
+    "vendor_address": "7700 Frontage Road, Omaha NE 68127",
+    "vendor_tax_id": null,
+    "vendor_bank_account": null,
+    "invoice_number": "TER-2026-4419",
+    "purchase_order_number": null,
+    "issue_date": "08 Apr 2026",
+    "due_date": "08 May 2026",
+    "currency": "$",
+    "subtotal": "22,642.50",
+    "tax_amount": "1,584.98",
+    "discount_amount": null,
+    "shipping_amount": null,
+    "total_amount": "24,227.48"
+  },
+  "line_items": [
+    {
+      "description": "Excavator A — weekly rental",
+      "quantity": "1",
+      "unit_price": "1,850.00",
+      "amount": "1,850.00"
+    },
+    {
+      "description": "Excavator B — weekly rental",
+      "quantity": "1",
+      "unit_price": "1,995.50",
+      "amount": "1,995.50"
+    },
+    {
+      "description": "Excavator C — weekly rental",
+      "quantity": "1",
+      "unit_price": "2,141.00",
+      "amount": "2,141.00"
+    },
+    {
+      "description": "Excavator D — weekly rental",
+      "quantity": "1",
+      "unit_price": "2,286.50",
+      "amount": "2,286.50"
+    },
+    {
+      "description": "Excavator E — weekly rental",
+      "quantity": "1",
+      "unit_price": "2,432.00",
+      "amount": "2,432.00"
+    },
+    {
+      "description": "Excavator F — weekly rental",
+      "quantity": "1",
+      "unit_price": "2,577.50",
+      "amount": "2,577.50"
+    },
+    {
+      "description": "Operator hours",
+      "quantity": "120",
+      "unit_price": "78.00",
+      "amount": "9,360.00"
+    }
+  ],
+  "page_count": 1,
+  "scanned": false,
+  "injected_errors": [
+    {
+      "kind": "hallucinated",
+      "field": "vendor_bank_account",
+      "value": "Wells Fargo 8827-119043",
+      "snippet": "Account: Wells Fargo 8827-119043"
+    }
+  ]
+}

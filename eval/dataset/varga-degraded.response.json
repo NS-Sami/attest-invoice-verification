@@ -1,0 +1,76 @@
+{
+  "unreadable": false,
+  "reason": null,
+  "vendor_name": {
+    "value": "Varga Elektronik Kft.",
+    "source_snippet": "Varga Elektronik Kft."
+  },
+  "vendor_address": {
+    "value": "Váci út 91, 1139 Budapest",
+    "source_snippet": "Váci út 91, 1139 Budapest"
+  },
+  "vendor_tax_id": {
+    "value": null,
+    "source_snippet": null
+  },
+  "vendor_bank_account": {
+    "value": null,
+    "source_snippet": null
+  },
+  "invoice_number": {
+    "value": "VE-2026-0441",
+    "source_snippet": "Invoice No. VE-2026-0441"
+  },
+  "purchase_order_number": {
+    "value": null,
+    "source_snippet": null
+  },
+  "issue_date": {
+    "value": "26 Feb 2026",
+    "source_snippet": "Date Issued 26 Feb 2026"
+  },
+  "due_date": {
+    "value": "28 Mar 2026",
+    "source_snippet": "Payment Due 28 Mar 2026"
+  },
+  "currency": {
+    "value": "€",
+    "source_snippet": "Total Due €"
+  },
+  "subtotal": {
+    "value": "4.239,00",
+    "source_snippet": "Subtotal 4.239,00"
+  },
+  "tax_amount": {
+    "value": "1.144,53",
+    "source_snippet": "VAT 27.00% 1.144,53"
+  },
+  "discount_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "shipping_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "total_amount": {
+    "value": "5.383,53",
+    "source_snippet": "Total Due 5.383,53"
+  },
+  "line_items": [
+    {
+      "description": "Control module, 24V DC",
+      "quantity": "30",
+      "unit_price": "112,40",
+      "amount": "3.372,00",
+      "source_snippet": "Control module, 24V DC 30 112,40 3.372,00"
+    },
+    {
+      "description": "Wiring harness, 2m",
+      "quantity": "30",
+      "unit_price": "28,90",
+      "amount": "867,00",
+      "source_snippet": "Wiring harness, 2m 30 28,90 867,00"
+    }
+  ]
+}

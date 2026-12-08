@@ -1,0 +1,44 @@
+{
+  "doc_type": "invoice",
+  "currency_iso": "SEK",
+  "fields": {
+    "vendor_name": "Lindqvist Konsult AB",
+    "vendor_address": "Sveavägen 44, 111 34 Stockholm",
+    "vendor_tax_id": null,
+    "vendor_bank_account": null,
+    "invoice_number": "LK-2026-019",
+    "purchase_order_number": null,
+    "issue_date": "30 Jan 2026",
+    "due_date": null,
+    "currency": "kr",
+    "subtotal": "87,600.00",
+    "tax_amount": "21,900.00",
+    "discount_amount": null,
+    "shipping_amount": null,
+    "total_amount": "109,500.00"
+  },
+  "line_items": [
+    {
+      "description": "Systems architecture review",
+      "quantity": "48",
+      "unit_price": "1,450.00",
+      "amount": "69,600.00"
+    },
+    {
+      "description": "Documentation package",
+      "quantity": "1",
+      "unit_price": "18,000.00",
+      "amount": "18,000.00"
+    }
+  ],
+  "page_count": 1,
+  "scanned": false,
+  "injected_errors": [
+    {
+      "kind": "hallucinated",
+      "field": "due_date",
+      "value": "01 Mar 2026",
+      "snippet": "Payment Due 01 Mar 2026"
+    }
+  ]
+}

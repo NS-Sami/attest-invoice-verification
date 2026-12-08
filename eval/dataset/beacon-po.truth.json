@@ -1,0 +1,43 @@
+{
+  "doc_type": "invoice",
+  "currency_iso": "GBP",
+  "fields": {
+    "vendor_name": "Beacon Electrical Contractors",
+    "vendor_address": "55 Foundry Street, Sheffield S1 2JE",
+    "vendor_tax_id": null,
+    "vendor_bank_account": "Barclays 20-45-11 88293014",
+    "invoice_number": "BEC-2026-0912",
+    "purchase_order_number": "PO-BEC-88213",
+    "issue_date": "20 Feb 2026",
+    "due_date": "22 Mar 2026",
+    "currency": "£",
+    "subtotal": "7,397.00",
+    "tax_amount": "1,479.40",
+    "discount_amount": null,
+    "shipping_amount": null,
+    "total_amount": "8,876.40"
+  },
+  "line_items": [
+    {
+      "description": "Distribution board installation",
+      "quantity": "3",
+      "unit_price": "1,180.00",
+      "amount": "3,540.00"
+    },
+    {
+      "description": "Armoured cable SWA 4mm (metres)",
+      "quantity": "420",
+      "unit_price": "7.85",
+      "amount": "3,297.00"
+    },
+    {
+      "description": "Certification and testing",
+      "quantity": "1",
+      "unit_price": "560.00",
+      "amount": "560.00"
+    }
+  ],
+  "page_count": 1,
+  "scanned": false,
+  "injected_errors": []
+}

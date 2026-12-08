@@ -1,0 +1,76 @@
+{
+  "unreadable": false,
+  "reason": null,
+  "vendor_name": {
+    "value": "Calloway & Finch LLP",
+    "source_snippet": "Calloway & Finch LLP"
+  },
+  "vendor_address": {
+    "value": "330 Bay Street, Suite 1400, Toronto ON M5H 2S8",
+    "source_snippet": "330 Bay Street, Suite 1400, Toronto ON M5H 2S8"
+  },
+  "vendor_tax_id": {
+    "value": null,
+    "source_snippet": null
+  },
+  "vendor_bank_account": {
+    "value": null,
+    "source_snippet": null
+  },
+  "invoice_number": {
+    "value": "CF-2026-0087",
+    "source_snippet": "Invoice No. CF-2026-0087"
+  },
+  "purchase_order_number": {
+    "value": null,
+    "source_snippet": null
+  },
+  "issue_date": {
+    "value": "05/03/2026",
+    "source_snippet": "Date Issued 05/03/2026"
+  },
+  "due_date": {
+    "value": "05/04/2026",
+    "source_snippet": "Payment Due 05/04/2026"
+  },
+  "currency": {
+    "value": "$",
+    "source_snippet": "Total Due $"
+  },
+  "subtotal": {
+    "value": "8,030.00",
+    "source_snippet": "Subtotal 8,030.00"
+  },
+  "tax_amount": {
+    "value": "1,043.90",
+    "source_snippet": "VAT 13.00% 1,043.90"
+  },
+  "discount_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "shipping_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "total_amount": {
+    "value": "9,073.90",
+    "source_snippet": "Total Due 9,073.90"
+  },
+  "line_items": [
+    {
+      "description": "Contract review — senior counsel",
+      "quantity": "14",
+      "unit_price": "485.00",
+      "amount": "6,790.00",
+      "source_snippet": "Contract review — senior counsel 14 485.00 6,790.00"
+    },
+    {
+      "description": "Filing and disbursements",
+      "quantity": "1",
+      "unit_price": "1,240.00",
+      "amount": "1,240.00",
+      "source_snippet": "Filing and disbursements 1 1,240.00 1,240.00"
+    }
+  ]
+}

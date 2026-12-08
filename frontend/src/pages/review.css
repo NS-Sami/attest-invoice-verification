@@ -1,0 +1,166 @@
+/* The review screen. Fixed document pane, scrolling field pane, sticky header
+ * and footer. */
+
+.review {
+  display: grid;
+  grid-template-rows: var(--header-h) 1fr var(--footer-h);
+  height: 100vh;
+  background: var(--paper);
+}
+
+.review--waiting {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ── header ──────────────────────────────────────────────────────────────── */
+
+.review__header {
+  display: flex;
+  align-items: center;
+  gap: var(--s3);
+  padding: 0 var(--s4);
+  background: var(--panel);
+  border-bottom: 1px solid var(--rule-hair);
+  /* The one place the panel shadow is used. */
+  box-shadow: var(--shadow-panel);
+  z-index: 2;
+}
+
+.review__back {
+  width: 28px;
+  height: 28px;
+  flex: none;
+  background: none;
+  border: 1px solid transparent;
+  border-radius: var(--r-sm);
+  color: var(--ink);
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.review__back:hover {
+  border-color: var(--rule);
+}
+
+.review__filename {
+  font-family: var(--font-data);
+  font-size: var(--t-sm);
+  color: var(--ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 260px;
+}
+
+.review__vendor {
+  font-size: var(--t-sm);
+  font-weight: 500;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.review__type {
+  color: var(--ink-muted);
+}
+
+.review__spacer {
+  flex: 1;
+}
+
+/* The counter is the only thing in the header allowed colour, and only when
+ * there is something to answer for. */
+.review__count {
+  font-size: var(--t-sm);
+  font-weight: 500;
+  color: var(--queried);
+  white-space: nowrap;
+}
+
+.review__count[data-clear] {
+  color: var(--verified);
+}
+
+/* ── body ────────────────────────────────────────────────────────────────── */
+
+.review__body {
+  display: grid;
+  grid-template-columns: 55% 45%;
+  min-height: 0;
+}
+
+.review__fields {
+  overflow-y: auto;
+  padding: var(--s3) var(--s3) var(--s7);
+  background: var(--paper);
+}
+
+.review__group {
+  background: var(--panel);
+  border: 1px solid var(--rule-hair);
+  border-radius: var(--r-md);
+  margin-bottom: var(--s4);
+  overflow: hidden;
+}
+
+.review__group .group-heading {
+  border-bottom: 1px solid var(--rule-hair);
+  padding: var(--s3) var(--s4);
+}
+
+.review__group .recon {
+  margin: 0;
+  border-left: 0;
+  border-right: 0;
+  border-bottom: 0;
+  border-radius: 0;
+}
+
+/* ── footer ──────────────────────────────────────────────────────────────── */
+
+.review__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s4);
+  padding: 0 var(--s5);
+  background: var(--panel);
+  border-top: 1px solid var(--rule-hair);
+  z-index: 2;
+}
+
+.review__footer-count {
+  font-size: var(--t-sm);
+  color: var(--ink-muted);
+}
+
+/* ── responsive ──────────────────────────────────────────────────────────── */
+
+/* Below 1024px the panes stack — document above fields. A desktop tool that
+ * degrades honestly rather than pretending to be mobile-first. */
+@media (max-width: 1024px) {
+  .review {
+    height: auto;
+    min-height: 100vh;
+  }
+
+  .review__body {
+    grid-template-columns: 1fr;
+  }
+
+  .doc-pane {
+    height: 60vh;
+    border-right: 0;
+    border-bottom: 1px solid var(--rule-hair);
+  }
+
+  .review__filename {
+    max-width: 140px;
+  }
+
+  .review__vendor,
+  .review__type {
+    display: none;
+  }
+}

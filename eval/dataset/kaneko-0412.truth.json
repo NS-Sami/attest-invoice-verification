@@ -1,0 +1,43 @@
+{
+  "doc_type": "invoice",
+  "currency_iso": "USD",
+  "fields": {
+    "vendor_name": "Kaneko Trading Co., Ltd.",
+    "vendor_address": "1-4-2 Kanda, Chiyoda-ku, Tokyo 101-0047, Japan",
+    "vendor_tax_id": "JP-4820-1193",
+    "vendor_bank_account": "SMBC 0041-882-1174",
+    "invoice_number": "KT-2026-0412",
+    "purchase_order_number": null,
+    "issue_date": "14 Mar 2026",
+    "due_date": "13 Apr 2026",
+    "currency": "$",
+    "subtotal": "4,072.00",
+    "tax_amount": "325.76",
+    "discount_amount": null,
+    "shipping_amount": null,
+    "total_amount": "4,397.76"
+  },
+  "line_items": [
+    {
+      "description": "Precision bearing assembly, 40mm",
+      "quantity": "12",
+      "unit_price": "184.00",
+      "amount": "2,208.00"
+    },
+    {
+      "description": "Hardened steel shaft, 300mm",
+      "quantity": "8",
+      "unit_price": "212.50",
+      "amount": "1,700.00"
+    },
+    {
+      "description": "Freight and handling",
+      "quantity": "1",
+      "unit_price": "164.00",
+      "amount": "164.00"
+    }
+  ],
+  "page_count": 1,
+  "scanned": false,
+  "injected_errors": []
+}

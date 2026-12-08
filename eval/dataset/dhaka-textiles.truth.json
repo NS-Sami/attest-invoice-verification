@@ -1,0 +1,50 @@
+{
+  "doc_type": "invoice",
+  "currency_iso": "BDT",
+  "fields": {
+    "vendor_name": "Dhaka Textiles Limited",
+    "vendor_address": "Plot 22, Tejgaon I/A, Dhaka 1208, Bangladesh",
+    "vendor_tax_id": null,
+    "vendor_bank_account": null,
+    "invoice_number": "DTL-INV-3391",
+    "purchase_order_number": null,
+    "issue_date": "02 Apr 2026",
+    "due_date": "02 May 2026",
+    "currency": "Tk",
+    "subtotal": "608,700.00",
+    "tax_amount": "91,305.00",
+    "discount_amount": null,
+    "shipping_amount": "18,500.00",
+    "total_amount": "718,505.00"
+  },
+  "line_items": [
+    {
+      "description": "Cotton jersey 180gsm (metres)",
+      "quantity": "2400",
+      "unit_price": "214.00",
+      "amount": "513,600.00"
+    },
+    {
+      "description": "Ribbed collar trim (metres)",
+      "quantity": "600",
+      "unit_price": "88.50",
+      "amount": "53,100.00"
+    },
+    {
+      "description": "Dyeing and finishing",
+      "quantity": "1",
+      "unit_price": "42,000.00",
+      "amount": "42,000.00"
+    }
+  ],
+  "page_count": 1,
+  "scanned": false,
+  "injected_errors": [
+    {
+      "kind": "hallucinated",
+      "field": "vendor_tax_id",
+      "value": "BIN-004182993-0102",
+      "snippet": "VAT Registration BIN-004182993-0102"
+    }
+  ]
+}

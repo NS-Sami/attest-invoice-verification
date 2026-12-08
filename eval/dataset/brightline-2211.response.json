@@ -1,0 +1,83 @@
+{
+  "unreadable": false,
+  "reason": null,
+  "vendor_name": {
+    "value": "Brightline Studio",
+    "source_snippet": "Brightline Studio"
+  },
+  "vendor_address": {
+    "value": "44 Rivington Street, London EC2A 3QP",
+    "source_snippet": "44 Rivington Street, London EC2A 3QP"
+  },
+  "vendor_tax_id": {
+    "value": null,
+    "source_snippet": null
+  },
+  "vendor_bank_account": {
+    "value": null,
+    "source_snippet": null
+  },
+  "invoice_number": {
+    "value": "BLS-2211",
+    "source_snippet": "Invoice No. BLS-2211"
+  },
+  "purchase_order_number": {
+    "value": "PO-99341",
+    "source_snippet": "PO Number PO-99341"
+  },
+  "issue_date": {
+    "value": "03 Feb 2026",
+    "source_snippet": "Date Issued 03 Feb 2026"
+  },
+  "due_date": {
+    "value": "05 Mar 2026",
+    "source_snippet": "Payment Due 05 Mar 2026"
+  },
+  "currency": {
+    "value": "£",
+    "source_snippet": "Total Due £"
+  },
+  "subtotal": {
+    "value": "14,220.00",
+    "source_snippet": "Subtotal 14,220.00"
+  },
+  "tax_amount": {
+    "value": "2,844.00",
+    "source_snippet": "VAT 20.00% 2,844.00"
+  },
+  "discount_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "shipping_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "total_amount": {
+    "value": "18,504.00",
+    "source_snippet": "Total Due 17,064.00"
+  },
+  "line_items": [
+    {
+      "description": "Brand identity — discovery workshop",
+      "quantity": "2",
+      "unit_price": "1,200.00",
+      "amount": "2,400.00",
+      "source_snippet": "Brand identity — discovery workshop 2 1,200.00 2,400.00"
+    },
+    {
+      "description": "Design system, 42 components",
+      "quantity": "1",
+      "unit_price": "8,400.00",
+      "amount": "8,400.00",
+      "source_snippet": "Design system, 42 components 1 8,400.00 8,400.00"
+    },
+    {
+      "description": "Implementation support (hours)",
+      "quantity": "36",
+      "unit_price": "95.00",
+      "amount": "3,420.00",
+      "source_snippet": "Implementation support (hours) 36 95.00 3,420.00"
+    }
+  ]
+}

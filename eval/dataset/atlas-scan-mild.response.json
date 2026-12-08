@@ -1,0 +1,83 @@
+{
+  "unreadable": false,
+  "reason": null,
+  "vendor_name": {
+    "value": "Atlas Fasteners Pty Ltd",
+    "source_snippet": "Atlas Fasteners Pty Ltd"
+  },
+  "vendor_address": {
+    "value": "12 Kembla Street, Wollongong NSW 2500",
+    "source_snippet": "12 Kembla Street, Wollongong NSW 2500"
+  },
+  "vendor_tax_id": {
+    "value": null,
+    "source_snippet": null
+  },
+  "vendor_bank_account": {
+    "value": null,
+    "source_snippet": null
+  },
+  "invoice_number": {
+    "value": "AF-2026-3320",
+    "source_snippet": "Invoice No. AF-2026-3320"
+  },
+  "purchase_order_number": {
+    "value": null,
+    "source_snippet": null
+  },
+  "issue_date": {
+    "value": "08 Mar 2026",
+    "source_snippet": "Date Issued 08 Mar 2026"
+  },
+  "due_date": {
+    "value": "07 Apr 2026",
+    "source_snippet": "Payment Due 07 Apr 2026"
+  },
+  "currency": {
+    "value": "$",
+    "source_snippet": "Total Due $"
+  },
+  "subtotal": {
+    "value": "3,985.00",
+    "source_snippet": "Subtotal 3,985.00"
+  },
+  "tax_amount": {
+    "value": "398.50",
+    "source_snippet": "VAT 10.00% 398.50"
+  },
+  "discount_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "shipping_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "total_amount": {
+    "value": "4,383.50",
+    "source_snippet": "Total Due 4,383.50"
+  },
+  "line_items": [
+    {
+      "description": "Hex bolt M12x60 galvanised (box)",
+      "quantity": "40",
+      "unit_price": "62.40",
+      "amount": "2,496.00",
+      "source_snippet": "Hex bolt M12x60 galvanised (box) 40 62.40 2,496.00"
+    },
+    {
+      "description": "Nyloc nut M12 (box)",
+      "quantity": "40",
+      "unit_price": "28.10",
+      "amount": "1,124.00",
+      "source_snippet": "Nyloc nut M12 (box) 40 28.10 1,124.00"
+    },
+    {
+      "description": "Flat washer M12 (box)",
+      "quantity": "25",
+      "unit_price": "14.60",
+      "amount": "365.00",
+      "source_snippet": "Flat washer M12 (box) 25 14.60 365.00"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "unreadable": false,
+  "reason": null,
+  "vendor_name": {
+    "value": "Kaneko Trading Co., Ltd.",
+    "source_snippet": "Kaneko Trading Co., Ltd."
+  },
+  "vendor_address": {
+    "value": "1-4-2 Kanda, Chiyoda-ku, Tokyo 101-0047, Japan",
+    "source_snippet": "1-4-2 Kanda, Chiyoda-ku, Tokyo 101-0047, Japan"
+  },
+  "vendor_tax_id": {
+    "value": "JP-4820-1193",
+    "source_snippet": "Tax ID JP-4820-1193"
+  },
+  "vendor_bank_account": {
+    "value": "SMBC 0041-882-1174",
+    "source_snippet": "Account: SMBC 0041-882-1174"
+  },
+  "invoice_number": {
+    "value": "KT-2026-0412",
+    "source_snippet": "Invoice No. KT-2026-0412"
+  },
+  "purchase_order_number": {
+    "value": null,
+    "source_snippet": null
+  },
+  "issue_date": {
+    "value": "14 Mar 2026",
+    "source_snippet": "Date Issued 14 Mar 2026"
+  },
+  "due_date": {
+    "value": "13 Apr 2026",
+    "source_snippet": "Payment Due 13 Apr 2026"
+  },
+  "currency": {
+    "value": "$",
+    "source_snippet": "Total Due $"
+  },
+  "subtotal": {
+    "value": "4,072.00",
+    "source_snippet": "Subtotal 4,072.00"
+  },
+  "tax_amount": {
+    "value": "325.76",
+    "source_snippet": "VAT 8.00% 325.76"
+  },
+  "discount_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "shipping_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "total_amount": {
+    "value": "4,397.76",
+    "source_snippet": "Total Due 4,397.76"
+  },
+  "line_items": [
+    {
+      "description": "Precision bearing assembly, 40mm",
+      "quantity": "12",
+      "unit_price": "184.00",
+      "amount": "2,208.00",
+      "source_snippet": "Precision bearing assembly, 40mm 12 184.00 2,208.00"
+    },
+    {
+      "description": "Hardened steel shaft, 300mm",
+      "quantity": "8",
+      "unit_price": "212.50",
+      "amount": "1,700.00",
+      "source_snippet": "Hardened steel shaft, 300mm 8 212.50 1,700.00"
+    },
+    {
+      "description": "Freight and handling",
+      "quantity": "1",
+      "unit_price": "164.00",
+      "amount": "164.00",
+      "source_snippet": "Freight and handling 1 164.00 164.00"
+    }
+  ]
+}

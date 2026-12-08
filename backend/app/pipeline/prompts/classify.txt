@@ -1,0 +1,17 @@
+VERSION: classify-v1
+
+Identify what kind of document this is.
+
+Reply with exactly one of these words and nothing else:
+
+  invoice           a request for payment issued by a supplier
+  receipt           proof that a payment already happened
+  purchase_order    a buyer's order to a supplier, issued before fulfilment
+  unknown           anything else, or too degraded to tell
+
+Choose `unknown` rather than guessing between two of the others. A document
+classified `unknown` goes to a person, which is the correct outcome when the
+answer is not clear. A document classified wrongly is extracted against the
+wrong schema and produces confident nonsense.
+
+One word. No punctuation, no explanation.

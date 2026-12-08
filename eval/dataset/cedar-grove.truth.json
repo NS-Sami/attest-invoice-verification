@@ -1,0 +1,51 @@
+{
+  "doc_type": "invoice",
+  "currency_iso": "USD",
+  "fields": {
+    "vendor_name": "Cedar Grove Timber Co.",
+    "vendor_address": "4410 Mill Road, Eugene OR 97402",
+    "vendor_tax_id": null,
+    "vendor_bank_account": "US Bank 1902-44718",
+    "invoice_number": "CGT-8842",
+    "purchase_order_number": "PO-2026-0155",
+    "issue_date": "11 Feb 2026",
+    "due_date": "13 Mar 2026",
+    "currency": "$",
+    "subtotal": "10,598.00",
+    "tax_amount": null,
+    "discount_amount": null,
+    "shipping_amount": null,
+    "total_amount": "10,598.00"
+  },
+  "line_items": [
+    {
+      "description": "Douglas fir 2x6x12 (each)",
+      "quantity": "240",
+      "unit_price": "18.75",
+      "amount": "4,500.00"
+    },
+    {
+      "description": "Plywood sheathing 4x8 (each)",
+      "quantity": "120",
+      "unit_price": "42.90",
+      "amount": "5,148.00"
+    },
+    {
+      "description": "Delivery — two truckloads",
+      "quantity": "2",
+      "unit_price": "475.00",
+      "amount": "950.00"
+    }
+  ],
+  "page_count": 1,
+  "scanned": false,
+  "injected_errors": [
+    {
+      "kind": "extra_row",
+      "description": "Environmental surcharge",
+      "quantity": "1",
+      "unit_price": "185.00",
+      "amount": "185.00"
+    }
+  ]
+}

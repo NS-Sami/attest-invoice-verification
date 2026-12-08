@@ -1,0 +1,43 @@
+{
+  "doc_type": "invoice",
+  "currency_iso": "NZD",
+  "fields": {
+    "vendor_name": "Harbourfront Marine Services",
+    "vendor_address": "Pier 14, Dockside Road, Auckland 1010",
+    "vendor_tax_id": null,
+    "vendor_bank_account": null,
+    "invoice_number": "HMS-2026-228",
+    "purchase_order_number": null,
+    "issue_date": "21 Mar 2026",
+    "due_date": "20 Apr 2026",
+    "currency": "$",
+    "subtotal": "9,016.00",
+    "tax_amount": "1,352.40",
+    "discount_amount": "650.00",
+    "shipping_amount": "310.00",
+    "total_amount": "10,028.40"
+  },
+  "line_items": [
+    {
+      "description": "Hull inspection and survey",
+      "quantity": "1",
+      "unit_price": "4,200.00",
+      "amount": "4,200.00"
+    },
+    {
+      "description": "Antifoul application (sqm)",
+      "quantity": "88",
+      "unit_price": "46.00",
+      "amount": "4,048.00"
+    },
+    {
+      "description": "Anode replacement set",
+      "quantity": "6",
+      "unit_price": "128.00",
+      "amount": "768.00"
+    }
+  ],
+  "page_count": 1,
+  "scanned": false,
+  "injected_errors": []
+}

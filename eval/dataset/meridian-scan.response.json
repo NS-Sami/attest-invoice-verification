@@ -1,0 +1,83 @@
+{
+  "unreadable": false,
+  "reason": null,
+  "vendor_name": {
+    "value": "Meridian Supply Partners",
+    "source_snippet": "Meridian Supply Partners"
+  },
+  "vendor_address": {
+    "value": "Postbus 1182, 1000 BD Amsterdam",
+    "source_snippet": "Postbus 1182, 1000 BD Amsterdam"
+  },
+  "vendor_tax_id": {
+    "value": "NL812947201B01",
+    "source_snippet": "Tax ID NL812947201B01"
+  },
+  "vendor_bank_account": {
+    "value": null,
+    "source_snippet": null
+  },
+  "invoice_number": {
+    "value": "MSP/2026/0087",
+    "source_snippet": "Invoice No. MSP/2026/0087"
+  },
+  "purchase_order_number": {
+    "value": null,
+    "source_snippet": null
+  },
+  "issue_date": {
+    "value": "22 Jan 2026",
+    "source_snippet": "Date Issued 22 Jan 2026"
+  },
+  "due_date": {
+    "value": "21 Feb 2026",
+    "source_snippet": "Payment Due 21 Feb 2026"
+  },
+  "currency": {
+    "value": "€",
+    "source_snippet": "Total Due €"
+  },
+  "subtotal": {
+    "value": "2.694,30",
+    "source_snippet": "Subtotal 2.694,30"
+  },
+  "tax_amount": {
+    "value": "565,80",
+    "source_snippet": "VAT 21.00% 565,80"
+  },
+  "discount_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "shipping_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "total_amount": {
+    "value": "3.260,10",
+    "source_snippet": "Total Due 3.260,10"
+  },
+  "line_items": [
+    {
+      "description": "Corrugated packaging, 600x400",
+      "quantity": "450",
+      "unit_price": "2,35",
+      "amount": "1.057,50",
+      "source_snippet": "Corrugated packaging, 600x400 450 2,35 1.057,50"
+    },
+    {
+      "description": "Pallet wrap, 500mm heavy duty",
+      "quantity": "60",
+      "unit_price": "14,80",
+      "amount": "888,00",
+      "source_snippet": "Pallet wrap, 500mm heavy duty 60 14,80 888,00"
+    },
+    {
+      "description": "Adhesive label roll, 1000ct",
+      "quantity": "24",
+      "unit_price": "31,20",
+      "amount": "748,80",
+      "source_snippet": "Adhesive label roll, 1000ct 24 31,20 748,80"
+    }
+  ]
+}

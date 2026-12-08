@@ -1,0 +1,83 @@
+{
+  "unreadable": false,
+  "reason": null,
+  "vendor_name": {
+    "value": "Dhaka Textiles Limited",
+    "source_snippet": "Dhaka Textiles Limited"
+  },
+  "vendor_address": {
+    "value": "Plot 22, Tejgaon I/A, Dhaka 1208, Bangladesh",
+    "source_snippet": "Plot 22, Tejgaon I/A, Dhaka 1208, Bangladesh"
+  },
+  "vendor_tax_id": {
+    "value": "BIN-004182993-0102",
+    "source_snippet": "VAT Registration BIN-004182993-0102"
+  },
+  "vendor_bank_account": {
+    "value": null,
+    "source_snippet": null
+  },
+  "invoice_number": {
+    "value": "DTL-INV-3391",
+    "source_snippet": "Invoice No. DTL-INV-3391"
+  },
+  "purchase_order_number": {
+    "value": null,
+    "source_snippet": null
+  },
+  "issue_date": {
+    "value": "02 Apr 2026",
+    "source_snippet": "Date Issued 02 Apr 2026"
+  },
+  "due_date": {
+    "value": "02 May 2026",
+    "source_snippet": "Payment Due 02 May 2026"
+  },
+  "currency": {
+    "value": "Tk",
+    "source_snippet": "Total Due Tk"
+  },
+  "subtotal": {
+    "value": "608,700.00",
+    "source_snippet": "Subtotal 608,700.00"
+  },
+  "tax_amount": {
+    "value": "91,305.00",
+    "source_snippet": "VAT 15.00% 91,305.00"
+  },
+  "discount_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "shipping_amount": {
+    "value": "18,500.00",
+    "source_snippet": "Shipping 18,500.00"
+  },
+  "total_amount": {
+    "value": "718,505.00",
+    "source_snippet": "Total Due 718,505.00"
+  },
+  "line_items": [
+    {
+      "description": "Cotton jersey 180gsm (metres)",
+      "quantity": "2400",
+      "unit_price": "214.00",
+      "amount": "513,600.00",
+      "source_snippet": "Cotton jersey 180gsm (metres) 2400 214.00 513,600.00"
+    },
+    {
+      "description": "Ribbed collar trim (metres)",
+      "quantity": "600",
+      "unit_price": "88.50",
+      "amount": "53,100.00",
+      "source_snippet": "Ribbed collar trim (metres) 600 88.50 53,100.00"
+    },
+    {
+      "description": "Dyeing and finishing",
+      "quantity": "1",
+      "unit_price": "42,000.00",
+      "amount": "42,000.00",
+      "source_snippet": "Dyeing and finishing 1 42,000.00 42,000.00"
+    }
+  ]
+}

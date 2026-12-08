@@ -1,0 +1,69 @@
+{
+  "unreadable": false,
+  "reason": null,
+  "vendor_name": {
+    "value": "Pinecrest Facilities",
+    "source_snippet": "Pinecrest Facilities"
+  },
+  "vendor_address": {
+    "value": "19 Alder Way, Portland OR 97209",
+    "source_snippet": "19 Alder Way, Portland OR 97209"
+  },
+  "vendor_tax_id": {
+    "value": null,
+    "source_snippet": null
+  },
+  "vendor_bank_account": {
+    "value": null,
+    "source_snippet": null
+  },
+  "invoice_number": {
+    "value": "PF-5510",
+    "source_snippet": "Invoice No. PF-5510"
+  },
+  "purchase_order_number": {
+    "value": null,
+    "source_snippet": null
+  },
+  "issue_date": {
+    "value": "09 Jan 2026",
+    "source_snippet": "Date Issued 09 Jan 2026"
+  },
+  "due_date": {
+    "value": "24 Jan 2026",
+    "source_snippet": "Payment Due 24 Jan 2026"
+  },
+  "currency": {
+    "value": "$",
+    "source_snippet": "Total Due $"
+  },
+  "subtotal": {
+    "value": "2,850.00",
+    "source_snippet": "Subtotal 2,850.00"
+  },
+  "tax_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "discount_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "shipping_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "total_amount": {
+    "value": "2,850.00",
+    "source_snippet": "Total Due 2,850.00"
+  },
+  "line_items": [
+    {
+      "description": "Monthly cleaning contract — January",
+      "quantity": "1",
+      "unit_price": "2,850.00",
+      "amount": "2,850.00",
+      "source_snippet": "Monthly cleaning contract — January 1 2,850.00 2,850.00"
+    }
+  ]
+}

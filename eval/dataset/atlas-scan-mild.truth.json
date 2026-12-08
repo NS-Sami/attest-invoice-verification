@@ -1,0 +1,43 @@
+{
+  "doc_type": "invoice",
+  "currency_iso": "AUD",
+  "fields": {
+    "vendor_name": "Atlas Fasteners Pty Ltd",
+    "vendor_address": "12 Kembla Street, Wollongong NSW 2500",
+    "vendor_tax_id": null,
+    "vendor_bank_account": null,
+    "invoice_number": "AF-2026-3320",
+    "purchase_order_number": null,
+    "issue_date": "08 Mar 2026",
+    "due_date": "07 Apr 2026",
+    "currency": "$",
+    "subtotal": "3,985.00",
+    "tax_amount": "398.50",
+    "discount_amount": null,
+    "shipping_amount": null,
+    "total_amount": "4,383.50"
+  },
+  "line_items": [
+    {
+      "description": "Hex bolt M12x60 galvanised (box)",
+      "quantity": "40",
+      "unit_price": "62.40",
+      "amount": "2,496.00"
+    },
+    {
+      "description": "Nyloc nut M12 (box)",
+      "quantity": "40",
+      "unit_price": "28.10",
+      "amount": "1,124.00"
+    },
+    {
+      "description": "Flat washer M12 (box)",
+      "quantity": "25",
+      "unit_price": "14.60",
+      "amount": "365.00"
+    }
+  ],
+  "page_count": 1,
+  "scanned": true,
+  "injected_errors": []
+}

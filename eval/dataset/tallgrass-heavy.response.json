@@ -1,0 +1,111 @@
+{
+  "unreadable": false,
+  "reason": null,
+  "vendor_name": {
+    "value": "Tallgrass Equipment Rental",
+    "source_snippet": "Tallgrass Equipment Rental"
+  },
+  "vendor_address": {
+    "value": "7700 Frontage Road, Omaha NE 68127",
+    "source_snippet": "7700 Frontage Road, Omaha NE 68127"
+  },
+  "vendor_tax_id": {
+    "value": null,
+    "source_snippet": null
+  },
+  "vendor_bank_account": {
+    "value": "Wells Fargo 8827-119043",
+    "source_snippet": "Account: Wells Fargo 8827-119043"
+  },
+  "invoice_number": {
+    "value": "TER-2026-4419",
+    "source_snippet": "Invoice No. TER-2026-4419"
+  },
+  "purchase_order_number": {
+    "value": null,
+    "source_snippet": null
+  },
+  "issue_date": {
+    "value": "08 Apr 2026",
+    "source_snippet": "Date Issued 08 Apr 2026"
+  },
+  "due_date": {
+    "value": "08 May 2026",
+    "source_snippet": "Payment Due 08 May 2026"
+  },
+  "currency": {
+    "value": "$",
+    "source_snippet": "Total Due $"
+  },
+  "subtotal": {
+    "value": "22,642.50",
+    "source_snippet": "Subtotal 22,642.50"
+  },
+  "tax_amount": {
+    "value": "1,584.98",
+    "source_snippet": "VAT 7.00% 1,584.98"
+  },
+  "discount_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "shipping_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "total_amount": {
+    "value": "24,227.48",
+    "source_snippet": "Total Due 24,227.48"
+  },
+  "line_items": [
+    {
+      "description": "Excavator A — weekly rental",
+      "quantity": "1",
+      "unit_price": "1,850.00",
+      "amount": "1,850.00",
+      "source_snippet": "Excavator A — weekly rental 1 1,850.00 1,850.00"
+    },
+    {
+      "description": "Excavator B — weekly rental",
+      "quantity": "1",
+      "unit_price": "1,995.50",
+      "amount": "1,995.50",
+      "source_snippet": "Excavator B — weekly rental 1 1,995.50 1,995.50"
+    },
+    {
+      "description": "Excavator C — weekly rental",
+      "quantity": "1",
+      "unit_price": "2,141.00",
+      "amount": "2,141.00",
+      "source_snippet": "Excavator C — weekly rental 1 2,141.00 2,141.00"
+    },
+    {
+      "description": "Excavator D — weekly rental",
+      "quantity": "1",
+      "unit_price": "2,286.50",
+      "amount": "2,286.50",
+      "source_snippet": "Excavator D — weekly rental 1 2,286.50 2,286.50"
+    },
+    {
+      "description": "Excavator E — weekly rental",
+      "quantity": "1",
+      "unit_price": "2,432.00",
+      "amount": "2,432.00",
+      "source_snippet": "Excavator E — weekly rental 1 2,432.00 2,432.00"
+    },
+    {
+      "description": "Excavator F — weekly rental",
+      "quantity": "1",
+      "unit_price": "2,577.50",
+      "amount": "2,577.50",
+      "source_snippet": "Excavator F — weekly rental 1 2,577.50 2,577.50"
+    },
+    {
+      "description": "Operator hours",
+      "quantity": "120",
+      "unit_price": "78.00",
+      "amount": "9,360.00",
+      "source_snippet": "Operator hours 120 78.00 9,360.00"
+    }
+  ]
+}

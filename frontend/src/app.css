@@ -1,0 +1,143 @@
+/* Application shell. */
+
+.shell {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.shell--full {
+  height: 100vh;
+  overflow: hidden;
+}
+
+.shell__main {
+  flex: 1;
+  min-height: 0;
+}
+
+/* ── top rule ────────────────────────────────────────────────────────────── */
+
+/* A single hairline carrying the product mark, two links and the account.
+ * Not a sidebar, not a search strip, not a card grid. */
+.top-rule {
+  display: flex;
+  align-items: center;
+  gap: var(--s6);
+  height: var(--header-h);
+  padding: 0 var(--s5);
+  background: var(--panel);
+  border-bottom: 1px solid var(--rule-hair);
+  flex: none;
+}
+
+.top-rule__brand {
+  display: flex;
+  align-items: baseline;
+  gap: var(--s3);
+}
+
+.top-rule__mark {
+  font-weight: 700;
+  font-size: var(--t-base);
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+
+.top-rule__org {
+  font-size: var(--t-sm);
+  color: var(--ink-muted);
+}
+
+.top-rule__nav {
+  display: flex;
+  gap: var(--s5);
+  flex: 1;
+}
+
+/* Active navigation is ink with a weight change — never a coloured pill. */
+.top-rule__link {
+  font-size: var(--t-sm);
+  color: var(--ink-muted);
+  text-decoration: none;
+  padding: var(--s1) 0;
+  border-bottom: 2px solid transparent;
+}
+
+.top-rule__link:hover {
+  color: var(--ink);
+}
+
+.top-rule__link.active {
+  color: var(--ink);
+  font-weight: 600;
+  border-bottom-color: var(--ink);
+}
+
+.top-rule__account {
+  display: flex;
+  align-items: center;
+  gap: var(--s4);
+}
+
+.top-rule__signout {
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  font-size: var(--t-sm);
+  color: var(--ink-muted);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.top-rule__signout:hover {
+  color: var(--ink);
+}
+
+/* ── page frame ──────────────────────────────────────────────────────────── */
+
+.page {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: var(--s6) var(--s5) var(--s7);
+}
+
+.page__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--s4);
+  margin-bottom: var(--s5);
+}
+
+.page__title {
+  font-size: var(--t-xl);
+  letter-spacing: -0.01em;
+}
+
+.page__sub {
+  font-size: var(--t-sm);
+  color: var(--ink-muted);
+  margin-top: var(--s1);
+}
+
+/* ── responsive ──────────────────────────────────────────────────────────── */
+
+/* Usable down to 1024px. Below that the review screen stacks the document
+ * above the fields — degrading honestly rather than pretending to be
+ * mobile-first, because this is a desktop tool. */
+@media (max-width: 1024px) {
+  .page {
+    padding: var(--s5) var(--s4) var(--s6);
+  }
+
+  .top-rule {
+    gap: var(--s4);
+    padding: 0 var(--s4);
+  }
+
+  .top-rule__org {
+    display: none;
+  }
+}

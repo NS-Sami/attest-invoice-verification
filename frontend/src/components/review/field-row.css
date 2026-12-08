@@ -1,0 +1,88 @@
+/* One field row, carrying the verification margin on its left edge. */
+
+.field-row {
+  position: relative;
+  padding: var(--s2) var(--s4) var(--s1) var(--s4);
+  border-bottom: 1px solid var(--rule-hair);
+}
+
+.field-row:last-child {
+  border-bottom: 0;
+}
+
+/* Surface tone, not a coloured border — the margin bar already carries the
+ * state, and doubling it would compete with the reconciliation strip. */
+.field-row[data-active] {
+  background: var(--sunken);
+}
+
+.field-row__body {
+  display: grid;
+  grid-template-columns: 132px 1fr auto;
+  align-items: center;
+  gap: var(--s3);
+}
+
+.field-row__label {
+  cursor: help;
+  user-select: none;
+}
+
+/* The corrected mark — a hairline dot beside the label. */
+.field-row__mark {
+  color: var(--verified);
+  font-weight: 700;
+}
+
+.field-row__input {
+  width: 100%;
+  height: 28px;
+  padding: 0 var(--s2);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--r-sm);
+  font-size: var(--t-sm);
+  color: var(--ink);
+  transition: border-color 100ms ease, background-color 100ms ease;
+}
+
+/* Every figure is mono, tabular and right-aligned. Non-negotiable. */
+.field-row__input--num {
+  font-family: var(--font-data);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.field-row__input:hover:not(:disabled) {
+  border-color: var(--rule-hair);
+  background: var(--panel);
+}
+
+.field-row__input:focus {
+  outline: none;
+  border-color: var(--ink);
+  background: var(--panel);
+}
+
+.field-row__input:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 1px;
+}
+
+.field-row__input::placeholder {
+  color: var(--ink-faint);
+  font-style: normal;
+}
+
+.field-row__input:disabled {
+  color: var(--ink-body);
+  cursor: default;
+}
+
+.field-row__saving {
+  color: var(--ink-faint);
+}
+
+.field-row .validation-message {
+  padding-left: calc(132px + var(--s3));
+}

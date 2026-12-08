@@ -1,0 +1,43 @@
+# Production overlay:  docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d
+#
+# Migrations run as a release step, never on container start — see `make deploy-migrate`.
+
+name: attest
+
+services:
+  api:
+    volumes:
+      - documents:/data/documents
+    environment:
+      APP_ENV: production
+    command:
+      ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000", "--workers", "4"]
+    restart: unless-stopped
+    deploy:
+      resources:
+        limits: { memory: 2G }
+
+  worker:
+    volumes:
+      - documents:/data/documents
+    environment:
+      APP_ENV: production
+    restart: unless-stopped
+    deploy:
+      resources:
+        # Rasterising a 20-page scan at 300dpi is the memory high-water mark.
+        limits: { memory: 3G }
+
+  frontend:
+    restart: unless-stopped
+
+  postgres:
+    ports: []
+    restart: unless-stopped
+
+  redis:
+    ports: []
+    restart: unless-stopped
+
+volumes:
+  documents:

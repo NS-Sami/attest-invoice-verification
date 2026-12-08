@@ -1,0 +1,48 @@
+{
+  "doc_type": "invoice",
+  "currency_iso": "USD",
+  "fields": {
+    "vendor_name": "Solstice Data Services",
+    "vendor_address": "600 Congress Avenue, Austin TX 78701",
+    "vendor_tax_id": "US-83-4471902",
+    "vendor_bank_account": null,
+    "invoice_number": "SDS-INV-20260119",
+    "purchase_order_number": null,
+    "issue_date": "19 Jan 2026",
+    "due_date": "18 Feb 2026",
+    "currency": "$",
+    "subtotal": "25,500.00",
+    "tax_amount": "2,103.75",
+    "discount_amount": null,
+    "shipping_amount": null,
+    "total_amount": "27,603.75"
+  },
+  "line_items": [
+    {
+      "description": "Platform subscription — Q1",
+      "quantity": "1",
+      "unit_price": "14,500.00",
+      "amount": "14,500.00"
+    },
+    {
+      "description": "Additional seats (per seat)",
+      "quantity": "35",
+      "unit_price": "120.00",
+      "amount": "4,200.00"
+    },
+    {
+      "description": "Onboarding and migration",
+      "quantity": "1",
+      "unit_price": "6,800.00",
+      "amount": "6,800.00"
+    }
+  ],
+  "page_count": 1,
+  "scanned": false,
+  "injected_errors": [
+    {
+      "kind": "missed",
+      "field": "vendor_tax_id"
+    }
+  ]
+}

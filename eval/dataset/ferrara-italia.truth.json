@@ -1,0 +1,43 @@
+{
+  "doc_type": "invoice",
+  "currency_iso": "EUR",
+  "fields": {
+    "vendor_name": "Ferrara Componenti S.r.l.",
+    "vendor_address": "Via Emilia 214, 40068 Bologna, Italia",
+    "vendor_tax_id": "IT03847120372",
+    "vendor_bank_account": null,
+    "invoice_number": "FC-2026-00731",
+    "purchase_order_number": null,
+    "issue_date": "05 Feb 2026",
+    "due_date": "06 Apr 2026",
+    "currency": "€",
+    "subtotal": "2.815,00",
+    "tax_amount": "619,30",
+    "discount_amount": null,
+    "shipping_amount": null,
+    "total_amount": "3.434,30"
+  },
+  "line_items": [
+    {
+      "description": "Guarnizione in gomma NBR 45mm",
+      "quantity": "800",
+      "unit_price": "1,94",
+      "amount": "1.552,00"
+    },
+    {
+      "description": "Cuscinetto radiale 6205-2RS",
+      "quantity": "150",
+      "unit_price": "6,82",
+      "amount": "1.023,00"
+    },
+    {
+      "description": "Trasporto e imballaggio",
+      "quantity": "1",
+      "unit_price": "240,00",
+      "amount": "240,00"
+    }
+  ],
+  "page_count": 1,
+  "scanned": false,
+  "injected_errors": []
+}

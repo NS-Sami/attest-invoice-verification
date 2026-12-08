@@ -1,0 +1,54 @@
+.login {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--s5);
+}
+
+.login__form {
+  width: 100%;
+  max-width: 320px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s3);
+}
+
+.login__mark {
+  font-size: var(--t-2xl);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.login__tagline {
+  font-size: var(--t-sm);
+  color: var(--ink-muted);
+  margin-bottom: var(--s4);
+}
+
+.login__field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s1);
+}
+
+.login__submit {
+  margin-top: var(--s3);
+  height: 36px;
+}
+
+.login__switch {
+  background: none;
+  border: 0;
+  padding: var(--s2) 0 0;
+  font-size: var(--t-sm);
+  color: var(--ink-muted);
+  cursor: pointer;
+  text-align: left;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.login__switch:hover {
+  color: var(--ink);
+}

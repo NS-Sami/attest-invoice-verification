@@ -1,0 +1,83 @@
+{
+  "unreadable": false,
+  "reason": null,
+  "vendor_name": {
+    "value": "Beacon Electrical Contractors",
+    "source_snippet": "Beacon Electrical Contractors"
+  },
+  "vendor_address": {
+    "value": "55 Foundry Street, Sheffield S1 2JE",
+    "source_snippet": "55 Foundry Street, Sheffield S1 2JE"
+  },
+  "vendor_tax_id": {
+    "value": null,
+    "source_snippet": null
+  },
+  "vendor_bank_account": {
+    "value": "Barclays 20-45-11 88293014",
+    "source_snippet": "Account: Barclays 20-45-11 88293014"
+  },
+  "invoice_number": {
+    "value": "BEC-2026-0912",
+    "source_snippet": "Invoice No. BEC-2026-0912"
+  },
+  "purchase_order_number": {
+    "value": "PO-BEC-88213",
+    "source_snippet": "PO Number PO-BEC-88213"
+  },
+  "issue_date": {
+    "value": "20 Feb 2026",
+    "source_snippet": "Date Issued 20 Feb 2026"
+  },
+  "due_date": {
+    "value": "22 Mar 2026",
+    "source_snippet": "Payment Due 22 Mar 2026"
+  },
+  "currency": {
+    "value": "£",
+    "source_snippet": "Total Due £"
+  },
+  "subtotal": {
+    "value": "7,397.00",
+    "source_snippet": "Subtotal 7,397.00"
+  },
+  "tax_amount": {
+    "value": "1,479.40",
+    "source_snippet": "VAT 20.00% 1,479.40"
+  },
+  "discount_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "shipping_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "total_amount": {
+    "value": "8,876.40",
+    "source_snippet": "Total Due 8,876.40"
+  },
+  "line_items": [
+    {
+      "description": "Distribution board installation",
+      "quantity": "3",
+      "unit_price": "1,180.00",
+      "amount": "3,540.00",
+      "source_snippet": "Distribution board installation 3 1,180.00 3,540.00"
+    },
+    {
+      "description": "Armoured cable SWA 4mm (metres)",
+      "quantity": "420",
+      "unit_price": "7.85",
+      "amount": "3,297.00",
+      "source_snippet": "Armoured cable SWA 4mm (metres) 420 7.85 3,297.00"
+    },
+    {
+      "description": "Certification and testing",
+      "quantity": "1",
+      "unit_price": "560.00",
+      "amount": "560.00",
+      "source_snippet": "Certification and testing 1 560.00 560.00"
+    }
+  ]
+}

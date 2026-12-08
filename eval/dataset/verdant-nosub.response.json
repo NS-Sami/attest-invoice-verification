@@ -1,0 +1,83 @@
+{
+  "unreadable": false,
+  "reason": null,
+  "vendor_name": {
+    "value": "Verdant Landscaping",
+    "source_snippet": "Verdant Landscaping"
+  },
+  "vendor_address": {
+    "value": "221 Willow Road, Christchurch 8011",
+    "source_snippet": "221 Willow Road, Christchurch 8011"
+  },
+  "vendor_tax_id": {
+    "value": null,
+    "source_snippet": null
+  },
+  "vendor_bank_account": {
+    "value": null,
+    "source_snippet": null
+  },
+  "invoice_number": {
+    "value": "VL-2026-0067",
+    "source_snippet": "Invoice No. VL-2026-0067"
+  },
+  "purchase_order_number": {
+    "value": null,
+    "source_snippet": null
+  },
+  "issue_date": {
+    "value": "02 Mar 2026",
+    "source_snippet": "Date Issued 02 Mar 2026"
+  },
+  "due_date": {
+    "value": "01 Apr 2026",
+    "source_snippet": "Payment Due 01 Apr 2026"
+  },
+  "currency": {
+    "value": "$",
+    "source_snippet": "Total Due $"
+  },
+  "subtotal": {
+    "value": "12,960.00",
+    "source_snippet": "Subtotal 12,960.00"
+  },
+  "tax_amount": {
+    "value": "1,944.00",
+    "source_snippet": "VAT 15.00% 1,944.00"
+  },
+  "discount_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "shipping_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "total_amount": {
+    "value": "14,904.00",
+    "source_snippet": "Total Due 14,904.00"
+  },
+  "line_items": [
+    {
+      "description": "Site clearance and levelling",
+      "quantity": "1",
+      "unit_price": "3,400.00",
+      "amount": "3,400.00",
+      "source_snippet": "Site clearance and levelling 1 3,400.00 3,400.00"
+    },
+    {
+      "description": "Turf supply and lay (sqm)",
+      "quantity": "260",
+      "unit_price": "28.50",
+      "amount": "7,410.00",
+      "source_snippet": "Turf supply and lay (sqm) 260 28.50 7,410.00"
+    },
+    {
+      "description": "Irrigation install",
+      "quantity": "1",
+      "unit_price": "2,150.00",
+      "amount": "2,150.00",
+      "source_snippet": "Irrigation install 1 2,150.00 2,150.00"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "doc_type": "invoice",
+  "currency_iso": "AUD",
+  "fields": {
+    "vendor_name": "Kestrel IT Services",
+    "vendor_address": "Level 4, 88 Queen Street, Melbourne VIC 3000",
+    "vendor_tax_id": null,
+    "vendor_bank_account": null,
+    "invoice_number": "KIT-2026-1178",
+    "purchase_order_number": null,
+    "issue_date": "15 Apr 2026",
+    "due_date": "15 May 2026",
+    "currency": "$",
+    "subtotal": "9,810.00",
+    "tax_amount": "981.00",
+    "discount_amount": null,
+    "shipping_amount": null,
+    "total_amount": "10,791.00"
+  },
+  "line_items": [
+    {
+      "description": "Managed support — monthly",
+      "quantity": "1",
+      "unit_price": "5,400.00",
+      "amount": "5,400.00"
+    },
+    {
+      "description": "Incident response hours",
+      "quantity": "22",
+      "unit_price": "185.00",
+      "amount": "4,070.00"
+    },
+    {
+      "description": "Hardware procurement fee",
+      "quantity": "1",
+      "unit_price": "340.00",
+      "amount": "340.00"
+    }
+  ],
+  "page_count": 1,
+  "scanned": false,
+  "injected_errors": []
+}

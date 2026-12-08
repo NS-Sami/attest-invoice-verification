@@ -1,0 +1,83 @@
+{
+  "unreadable": false,
+  "reason": null,
+  "vendor_name": {
+    "value": "Kestrel IT Services",
+    "source_snippet": "Kestrel IT Services"
+  },
+  "vendor_address": {
+    "value": "Level 4, 88 Queen Street, Melbourne VIC 3000",
+    "source_snippet": "Level 4, 88 Queen Street, Melbourne VIC 3000"
+  },
+  "vendor_tax_id": {
+    "value": null,
+    "source_snippet": null
+  },
+  "vendor_bank_account": {
+    "value": null,
+    "source_snippet": null
+  },
+  "invoice_number": {
+    "value": "KIT-2026-1178",
+    "source_snippet": "Invoice No. KIT-2026-1178"
+  },
+  "purchase_order_number": {
+    "value": null,
+    "source_snippet": null
+  },
+  "issue_date": {
+    "value": "15 Apr 2026",
+    "source_snippet": "Date Issued 15 Apr 2026"
+  },
+  "due_date": {
+    "value": "15 May 2026",
+    "source_snippet": "Payment Due 15 May 2026"
+  },
+  "currency": {
+    "value": "$",
+    "source_snippet": "Total Due $"
+  },
+  "subtotal": {
+    "value": "9,810.00",
+    "source_snippet": "Subtotal 9,810.00"
+  },
+  "tax_amount": {
+    "value": "981.00",
+    "source_snippet": "VAT 10.00% 981.00"
+  },
+  "discount_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "shipping_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "total_amount": {
+    "value": "10,791.00",
+    "source_snippet": "Total Due 10,791.00"
+  },
+  "line_items": [
+    {
+      "description": "Managed support — monthly",
+      "quantity": "1",
+      "unit_price": "5,400.00",
+      "amount": "5,400.00",
+      "source_snippet": "Managed support — monthly 1 5,400.00 5,400.00"
+    },
+    {
+      "description": "Incident response hours",
+      "quantity": "22",
+      "unit_price": "185.00",
+      "amount": "4,070.00",
+      "source_snippet": "Incident response hours 22 185.00 4,070.00"
+    },
+    {
+      "description": "Hardware procurement fee",
+      "quantity": "1",
+      "unit_price": "340.00",
+      "amount": "340.00",
+      "source_snippet": "Hardware procurement fee 1 340.00 340.00"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "doc_type": "invoice",
+  "currency_iso": "NZD",
+  "fields": {
+    "vendor_name": "Verdant Landscaping",
+    "vendor_address": "221 Willow Road, Christchurch 8011",
+    "vendor_tax_id": null,
+    "vendor_bank_account": null,
+    "invoice_number": "VL-2026-0067",
+    "purchase_order_number": null,
+    "issue_date": "02 Mar 2026",
+    "due_date": "01 Apr 2026",
+    "currency": "$",
+    "subtotal": null,
+    "tax_amount": "1,944.00",
+    "discount_amount": null,
+    "shipping_amount": null,
+    "total_amount": "14,904.00"
+  },
+  "line_items": [
+    {
+      "description": "Site clearance and levelling",
+      "quantity": "1",
+      "unit_price": "3,400.00",
+      "amount": "3,400.00"
+    },
+    {
+      "description": "Turf supply and lay (sqm)",
+      "quantity": "260",
+      "unit_price": "28.50",
+      "amount": "7,410.00"
+    },
+    {
+      "description": "Irrigation install",
+      "quantity": "1",
+      "unit_price": "2,150.00",
+      "amount": "2,150.00"
+    }
+  ],
+  "page_count": 1,
+  "scanned": false,
+  "injected_errors": [
+    {
+      "kind": "hallucinated",
+      "field": "subtotal",
+      "value": "12,960.00",
+      "snippet": "Subtotal 12,960.00"
+    }
+  ]
+}

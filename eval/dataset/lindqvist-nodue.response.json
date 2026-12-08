@@ -1,0 +1,76 @@
+{
+  "unreadable": false,
+  "reason": null,
+  "vendor_name": {
+    "value": "Lindqvist Konsult AB",
+    "source_snippet": "Lindqvist Konsult AB"
+  },
+  "vendor_address": {
+    "value": "Sveavägen 44, 111 34 Stockholm",
+    "source_snippet": "Sveavägen 44, 111 34 Stockholm"
+  },
+  "vendor_tax_id": {
+    "value": null,
+    "source_snippet": null
+  },
+  "vendor_bank_account": {
+    "value": null,
+    "source_snippet": null
+  },
+  "invoice_number": {
+    "value": "LK-2026-019",
+    "source_snippet": "Invoice No. LK-2026-019"
+  },
+  "purchase_order_number": {
+    "value": null,
+    "source_snippet": null
+  },
+  "issue_date": {
+    "value": "30 Jan 2026",
+    "source_snippet": "Date Issued 30 Jan 2026"
+  },
+  "due_date": {
+    "value": "01 Mar 2026",
+    "source_snippet": "Payment Due 01 Mar 2026"
+  },
+  "currency": {
+    "value": "kr",
+    "source_snippet": "Total Due kr"
+  },
+  "subtotal": {
+    "value": "87,600.00",
+    "source_snippet": "Subtotal 87,600.00"
+  },
+  "tax_amount": {
+    "value": "21,900.00",
+    "source_snippet": "VAT 25.00% 21,900.00"
+  },
+  "discount_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "shipping_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "total_amount": {
+    "value": "109,500.00",
+    "source_snippet": "Total Due 109,500.00"
+  },
+  "line_items": [
+    {
+      "description": "Systems architecture review",
+      "quantity": "48",
+      "unit_price": "1,450.00",
+      "amount": "69,600.00",
+      "source_snippet": "Systems architecture review 48 1,450.00 69,600.00"
+    },
+    {
+      "description": "Documentation package",
+      "quantity": "1",
+      "unit_price": "18,000.00",
+      "amount": "18,000.00",
+      "source_snippet": "Documentation package 1 18,000.00 18,000.00"
+    }
+  ]
+}

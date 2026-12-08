@@ -1,0 +1,76 @@
+{
+  "unreadable": false,
+  "reason": null,
+  "vendor_name": {
+    "value": "Mistral Chimie SAS",
+    "source_snippet": "Mistral Chimie SAS"
+  },
+  "vendor_address": {
+    "value": "12 Rue de la Fonderie, 69007 Lyon",
+    "source_snippet": "12 Rue de la Fonderie, 69007 Lyon"
+  },
+  "vendor_tax_id": {
+    "value": null,
+    "source_snippet": null
+  },
+  "vendor_bank_account": {
+    "value": null,
+    "source_snippet": null
+  },
+  "invoice_number": {
+    "value": "MC-2026-0233",
+    "source_snippet": "Invoice No. MC-2026-0233"
+  },
+  "purchase_order_number": {
+    "value": null,
+    "source_snippet": null
+  },
+  "issue_date": {
+    "value": "15 Jan 2026",
+    "source_snippet": "Date Issued 15 Jan 2026"
+  },
+  "due_date": {
+    "value": "14 Feb 2026",
+    "source_snippet": "Payment Due 14 Feb 2026"
+  },
+  "currency": {
+    "value": "€",
+    "source_snippet": "Total Due €"
+  },
+  "subtotal": {
+    "value": "4.020,00",
+    "source_snippet": "Subtotal 4.020,00"
+  },
+  "tax_amount": {
+    "value": "804,00",
+    "source_snippet": "VAT 20.00% 804,00"
+  },
+  "discount_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "shipping_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "total_amount": {
+    "value": "4.824,00",
+    "source_snippet": "Total Due 4.824,00"
+  },
+  "line_items": [
+    {
+      "description": "Solvant industriel 25L",
+      "quantity": "40",
+      "unit_price": "78,50",
+      "amount": "3.140,00",
+      "source_snippet": "Solvant industriel 25L 40 78,50 3.140,00"
+    },
+    {
+      "description": "Bidon de sécurité",
+      "quantity": "40",
+      "unit_price": "22,00",
+      "amount": "880,00",
+      "source_snippet": "Bidon de sécurité 40 22,00 880,00"
+    }
+  ]
+}

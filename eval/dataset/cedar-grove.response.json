@@ -1,0 +1,90 @@
+{
+  "unreadable": false,
+  "reason": null,
+  "vendor_name": {
+    "value": "Cedar Grove Timber Co.",
+    "source_snippet": "Cedar Grove Timber Co."
+  },
+  "vendor_address": {
+    "value": "4410 Mill Road, Eugene OR 97402",
+    "source_snippet": "4410 Mill Road, Eugene OR 97402"
+  },
+  "vendor_tax_id": {
+    "value": null,
+    "source_snippet": null
+  },
+  "vendor_bank_account": {
+    "value": "US Bank 1902-44718",
+    "source_snippet": "Account: US Bank 1902-44718"
+  },
+  "invoice_number": {
+    "value": "CGT-8842",
+    "source_snippet": "Invoice No. CGT-8842"
+  },
+  "purchase_order_number": {
+    "value": "PO-2026-0155",
+    "source_snippet": "PO Number PO-2026-0155"
+  },
+  "issue_date": {
+    "value": "11 Feb 2026",
+    "source_snippet": "Date Issued 11 Feb 2026"
+  },
+  "due_date": {
+    "value": "13 Mar 2026",
+    "source_snippet": "Payment Due 13 Mar 2026"
+  },
+  "currency": {
+    "value": "$",
+    "source_snippet": "Total Due $"
+  },
+  "subtotal": {
+    "value": "10,598.00",
+    "source_snippet": "Subtotal 10,598.00"
+  },
+  "tax_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "discount_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "shipping_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "total_amount": {
+    "value": "10,598.00",
+    "source_snippet": "Total Due 10,598.00"
+  },
+  "line_items": [
+    {
+      "description": "Douglas fir 2x6x12 (each)",
+      "quantity": "240",
+      "unit_price": "18.75",
+      "amount": "4,500.00",
+      "source_snippet": "Douglas fir 2x6x12 (each) 240 18.75 4,500.00"
+    },
+    {
+      "description": "Plywood sheathing 4x8 (each)",
+      "quantity": "120",
+      "unit_price": "42.90",
+      "amount": "5,148.00",
+      "source_snippet": "Plywood sheathing 4x8 (each) 120 42.90 5,148.00"
+    },
+    {
+      "description": "Delivery — two truckloads",
+      "quantity": "2",
+      "unit_price": "475.00",
+      "amount": "950.00",
+      "source_snippet": "Delivery — two truckloads 2 475.00 950.00"
+    },
+    {
+      "description": "Environmental surcharge",
+      "quantity": "1",
+      "unit_price": "185.00",
+      "amount": "185.00",
+      "source_snippet": "Environmental surcharge"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "doc_type": "invoice",
+  "currency_iso": "EUR",
+  "fields": {
+    "vendor_name": "Varga Elektronik Kft.",
+    "vendor_address": "Váci út 91, 1139 Budapest",
+    "vendor_tax_id": null,
+    "vendor_bank_account": null,
+    "invoice_number": "VE-2026-0441",
+    "purchase_order_number": null,
+    "issue_date": "26 Feb 2026",
+    "due_date": "28 Mar 2026",
+    "currency": "€",
+    "subtotal": "4.239,00",
+    "tax_amount": "1.144,53",
+    "discount_amount": null,
+    "shipping_amount": null,
+    "total_amount": "5.383,53"
+  },
+  "line_items": [
+    {
+      "description": "Control module, 24V DC",
+      "quantity": "30",
+      "unit_price": "112,40",
+      "amount": "3.372,00"
+    },
+    {
+      "description": "Wiring harness, 2m",
+      "quantity": "30",
+      "unit_price": "28,90",
+      "amount": "867,00"
+    }
+  ],
+  "page_count": 1,
+  "scanned": true,
+  "injected_errors": [
+    {
+      "kind": "wrong",
+      "field": "subtotal",
+      "value": "4.239,00"
+    }
+  ]
+}

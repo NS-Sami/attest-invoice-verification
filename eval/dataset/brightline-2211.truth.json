@@ -1,0 +1,49 @@
+{
+  "doc_type": "invoice",
+  "currency_iso": "GBP",
+  "fields": {
+    "vendor_name": "Brightline Studio",
+    "vendor_address": "44 Rivington Street, London EC2A 3QP",
+    "vendor_tax_id": null,
+    "vendor_bank_account": null,
+    "invoice_number": "BLS-2211",
+    "purchase_order_number": "PO-99341",
+    "issue_date": "03 Feb 2026",
+    "due_date": "05 Mar 2026",
+    "currency": "£",
+    "subtotal": "14,220.00",
+    "tax_amount": "2,844.00",
+    "discount_amount": null,
+    "shipping_amount": null,
+    "total_amount": "17,064.00"
+  },
+  "line_items": [
+    {
+      "description": "Brand identity — discovery workshop",
+      "quantity": "2",
+      "unit_price": "1,200.00",
+      "amount": "2,400.00"
+    },
+    {
+      "description": "Design system, 42 components",
+      "quantity": "1",
+      "unit_price": "8,400.00",
+      "amount": "8,400.00"
+    },
+    {
+      "description": "Implementation support (hours)",
+      "quantity": "36",
+      "unit_price": "95.00",
+      "amount": "3,420.00"
+    }
+  ],
+  "page_count": 1,
+  "scanned": false,
+  "injected_errors": [
+    {
+      "kind": "wrong",
+      "field": "total_amount",
+      "value": "18,504.00"
+    }
+  ]
+}

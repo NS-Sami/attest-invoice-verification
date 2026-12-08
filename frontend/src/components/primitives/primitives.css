@@ -1,0 +1,217 @@
+/* Primitives. No colour appears here except the semantic tokens on banners. */
+
+/* ── buttons ─────────────────────────────────────────────────────────────── */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s2);
+  height: 32px;
+  padding: 0 var(--s4);
+  border-radius: var(--r-sm);
+  font-size: var(--t-sm);
+  font-weight: 500;
+  cursor: pointer;
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--ink);
+  white-space: nowrap;
+  /* Under the 120ms ceiling. The reconciliation strip is the only element
+   * allowed to exceed it. */
+  transition: background-color 100ms ease, border-color 100ms ease;
+}
+
+.btn--solid {
+  background: var(--ink);
+  color: var(--panel);
+  border-color: var(--ink);
+}
+
+.btn--solid:hover:not(:disabled) {
+  background: #000;
+}
+
+.btn--outline {
+  border-color: var(--rule);
+  background: var(--panel);
+}
+
+.btn--outline:hover:not(:disabled) {
+  border-color: var(--ink);
+}
+
+.btn--quiet {
+  padding: 0 var(--s2);
+  color: var(--ink-muted);
+}
+
+.btn--quiet:hover:not(:disabled) {
+  color: var(--ink);
+}
+
+/* Disabled is ink-faint on sunken — never a greyed-out coloured button. */
+.btn:disabled {
+  cursor: not-allowed;
+  background: var(--sunken);
+  border-color: var(--rule-hair);
+  color: var(--ink-faint);
+}
+
+/* ── inputs ──────────────────────────────────────────────────────────────── */
+
+.input {
+  width: 100%;
+  height: 30px;
+  padding: 0 var(--s2);
+  background: var(--panel);
+  border: 1px solid var(--rule-hair);
+  border-radius: var(--r-sm);
+  font-size: var(--t-sm);
+  color: var(--ink);
+  transition: border-color 100ms ease;
+}
+
+.input:hover {
+  border-color: var(--rule);
+}
+
+.input:focus {
+  border-color: var(--ink);
+  outline: none;
+}
+
+.input:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 1px;
+}
+
+.input--num {
+  font-family: var(--font-data);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.input[aria-invalid="true"] {
+  border-color: var(--violated);
+}
+
+.input:disabled {
+  background: var(--sunken);
+  color: var(--ink-faint);
+  cursor: not-allowed;
+}
+
+select.input {
+  height: 30px;
+  padding-right: var(--s5);
+  appearance: none;
+  background-image: none;
+  cursor: pointer;
+}
+
+/* ── headings ────────────────────────────────────────────────────────────── */
+
+.group-heading {
+  padding: var(--s5) 0 var(--s2) var(--s4);
+  margin: 0;
+}
+
+/* ── banners ─────────────────────────────────────────────────────────────── */
+
+.banner {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s3);
+  padding: var(--s3) var(--s4);
+  margin-bottom: var(--s2);
+  border-left: 3px solid;
+  font-size: var(--t-sm);
+  line-height: 1.45;
+}
+
+.banner[data-severity="warning"] {
+  background: var(--queried-bg);
+  border-left-color: var(--queried);
+  color: var(--ink-body);
+}
+
+.banner[data-severity="error"] {
+  background: var(--violated-bg);
+  border-left-color: var(--violated);
+  color: var(--ink-body);
+}
+
+.banner__body {
+  flex: 1;
+}
+
+.banner__dismiss {
+  flex: none;
+  background: none;
+  border: 0;
+  padding: 0;
+  font-size: var(--t-micro);
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  font-weight: 600;
+  color: var(--ink-muted);
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.banner__dismiss:hover {
+  color: var(--ink);
+}
+
+/* ── authenticated images ────────────────────────────────────────────────── */
+
+/* Holds the page's shape while the bytes are fetched, so the pane does not
+ * collapse and then jump when the image lands. A4 is 1:1.414. */
+.authed-image__pending {
+  width: 100%;
+  aspect-ratio: 1 / 1.414;
+  background: var(--panel);
+}
+
+.authed-image__failed {
+  padding: var(--s5);
+  background: var(--panel);
+  color: var(--ink-muted);
+}
+
+/* ── states ──────────────────────────────────────────────────────────────── */
+
+.empty {
+  padding: var(--s7) var(--s4);
+  text-align: left;
+  color: var(--ink-muted);
+}
+
+.empty__title {
+  font-size: var(--t-base);
+  margin-bottom: var(--s3);
+}
+
+.loading {
+  padding: var(--s5) var(--s4);
+  color: var(--ink-muted);
+}
+
+.error-note {
+  color: var(--violated);
+  font-size: var(--t-sm);
+  padding: var(--s2) 0;
+}
+
+/* ── validation message ──────────────────────────────────────────────────── */
+
+/* Height is reserved so a message appearing mid-edit never shifts the layout. */
+.validation-message {
+  min-height: 18px;
+  font-size: var(--t-sm);
+  line-height: 18px;
+  color: var(--violated);
+  padding-top: 2px;
+}

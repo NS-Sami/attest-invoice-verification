@@ -1,0 +1,286 @@
+/* Attest design tokens.
+ *
+ * The load-bearing rule, enforced by review: colour is reserved for
+ * verification state. The only saturated values in this file are the six
+ * semantic tokens. A button, a link, a heading or an active nav item that
+ * reaches for a brand colour is a bug.
+ */
+
+@import url("https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap");
+
+:root {
+  /* Surfaces — cool paper. Not cream, not warm. */
+  --paper: #f4f6f8;
+  --panel: #ffffff;
+  --sunken: #e9ecf1;
+  --overlay: #ffffff;
+
+  /* Ink — everything non-semantic */
+  --ink: #10141f;
+  --ink-body: #2c3342;
+  --ink-muted: #626b7d;
+  --ink-faint: #939baa;
+
+  /* Rules */
+  --rule-hair: #e1e5eb;
+  --rule: #c8ced8;
+  --rule-strong: #10141f;
+
+  /* Semantic — the ONLY colour in the product */
+  --verified: #14684a;
+  --verified-bg: #e8f2ed;
+  --queried: #a66b00;
+  --queried-bg: #fcf3e2;
+  --violated: #a3231a;
+  --violated-bg: #fbeeec;
+
+  /* Type */
+  --font-ui: "Archivo", system-ui, sans-serif;
+  --font-data: "IBM Plex Mono", ui-monospace, monospace;
+
+  --t-micro: 0.6875rem;
+  --t-sm: 0.8125rem;
+  --t-base: 0.9375rem;
+  --t-lg: 1.125rem;
+  --t-xl: 1.5rem;
+  --t-2xl: 2rem;
+
+  /* Space — 4px base */
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 24px;
+  --s6: 32px;
+  --s7: 48px;
+
+  --r-sm: 2px;
+  --r-md: 4px;
+
+  --shadow-panel: 0 1px 2px rgba(16, 20, 31, 0.05);
+
+  /* Layout */
+  --header-h: 52px;
+  --footer-h: 56px;
+  --margin-w: 3px;
+}
+
+/* ── reset ───────────────────────────────────────────────────────────────── */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink-body);
+  font-family: var(--font-ui);
+  font-size: var(--t-base);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+figure,
+blockquote,
+dl,
+dd {
+  margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.25;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+/* Keyboard operation is a primary path here, not an accessibility
+ * afterthought. Every interactive element gets the same ring. */
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+  border-radius: var(--r-sm);
+}
+
+:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* ── typography roles ────────────────────────────────────────────────────── */
+
+.micro {
+  font-size: var(--t-micro);
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
+/* Every figure in the product goes through here. Columns of numbers must align
+ * on the decimal point; that is not a preference. */
+.num {
+  font-family: var(--font-data);
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.mono {
+  font-family: var(--font-data);
+  font-variant-numeric: tabular-nums;
+}
+
+.muted {
+  color: var(--ink-muted);
+}
+
+.faint {
+  color: var(--ink-faint);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ── verification margin ─────────────────────────────────────────────────── */
+
+/* The single most important element in the product. Same position, same
+ * meaning, every screen. */
+.margin-bar {
+  position: absolute;
+  left: 0;
+  top: var(--s2);
+  bottom: var(--s2);
+  width: var(--margin-w);
+  border-radius: 0;
+}
+
+.margin-bar[data-state="verified"] {
+  background: var(--verified);
+}
+
+.margin-bar[data-state="queried"] {
+  background: var(--queried);
+}
+
+.margin-bar[data-state="violated"] {
+  background: var(--violated);
+}
+
+/* A person stood behind this value. Visually distinct from machine-verified:
+ * narrower, with an ink inner line. */
+.margin-bar[data-state="corrected"] {
+  width: 2px;
+  background: var(--verified);
+  border-left: 1px solid var(--ink);
+}
+
+.margin-bar[data-state="none"] {
+  background: transparent;
+}
+
+/* ── panels and rules ────────────────────────────────────────────────────── */
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--rule-hair);
+  border-radius: var(--r-md);
+}
+
+.rule {
+  border: 0;
+  border-top: 1px solid var(--rule-hair);
+  margin: 0;
+}
+
+/* ── links ───────────────────────────────────────────────────────────────── */
+
+a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  text-decoration-thickness: 1px;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+/* ── motion ──────────────────────────────────────────────────────────────── */
+
+/* Motion is reserved. The reconciliation strip is the only element in the
+ * product permitted a state animation, and the only one permitted a transition
+ * longer than 120ms. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ── scrollbars ──────────────────────────────────────────────────────────── */
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--rule) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: var(--rule);
+  border: 3px solid var(--paper);
+  border-radius: 6px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}

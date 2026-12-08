@@ -1,0 +1,76 @@
+{
+  "unreadable": false,
+  "reason": null,
+  "vendor_name": {
+    "value": "Sakura Packaging KK",
+    "source_snippet": "Sakura Packaging KK"
+  },
+  "vendor_address": {
+    "value": "3-8-1 Shinjuku, Tokyo 160-0022",
+    "source_snippet": "3-8-1 Shinjuku, Tokyo 160-0022"
+  },
+  "vendor_tax_id": {
+    "value": null,
+    "source_snippet": null
+  },
+  "vendor_bank_account": {
+    "value": null,
+    "source_snippet": null
+  },
+  "invoice_number": {
+    "value": "SPK-26-0455",
+    "source_snippet": "Invoice No. SPK-26-0455"
+  },
+  "purchase_order_number": {
+    "value": null,
+    "source_snippet": null
+  },
+  "issue_date": {
+    "value": "12 Mar 2026",
+    "source_snippet": "Date Issued 12 Mar 2026"
+  },
+  "due_date": {
+    "value": "11 Apr 2026",
+    "source_snippet": "Payment Due 11 Apr 2026"
+  },
+  "currency": {
+    "value": "¥",
+    "source_snippet": "Total Due ¥"
+  },
+  "subtotal": {
+    "value": "489,600.00",
+    "source_snippet": "Subtotal 489,600.00"
+  },
+  "tax_amount": {
+    "value": "48,960.00",
+    "source_snippet": "VAT 10.00% 48,960.00"
+  },
+  "discount_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "shipping_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "total_amount": {
+    "value": "538,560.00",
+    "source_snippet": "Total Due 538,560.00"
+  },
+  "line_items": [
+    {
+      "description": "Carton box A3 (per 100)",
+      "quantity": "120",
+      "unit_price": "2,840.00",
+      "amount": "340,800.00",
+      "source_snippet": "Carton box A3 (per 100) 120 2,840.00 340,800.00"
+    },
+    {
+      "description": "Protective foam insert",
+      "quantity": "2400",
+      "unit_price": "62.00",
+      "amount": "148,800.00",
+      "source_snippet": "Protective foam insert 2400 62.00 148,800.00"
+    }
+  ]
+}

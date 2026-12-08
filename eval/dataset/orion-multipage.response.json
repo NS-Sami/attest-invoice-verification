@@ -1,0 +1,258 @@
+{
+  "unreadable": false,
+  "reason": null,
+  "vendor_name": {
+    "value": "Orion Logistics AG",
+    "source_snippet": "Orion Logistics AG"
+  },
+  "vendor_address": {
+    "value": "Bahnhofstrasse 18, 8001 Zürich",
+    "source_snippet": "Bahnhofstrasse 18, 8001 Zürich"
+  },
+  "vendor_tax_id": {
+    "value": null,
+    "source_snippet": null
+  },
+  "vendor_bank_account": {
+    "value": null,
+    "source_snippet": null
+  },
+  "invoice_number": {
+    "value": "ORN-2026-11004",
+    "source_snippet": "Invoice No. ORN-2026-11004"
+  },
+  "purchase_order_number": {
+    "value": null,
+    "source_snippet": null
+  },
+  "issue_date": {
+    "value": "17 Feb 2026",
+    "source_snippet": "Date Issued 17 Feb 2026"
+  },
+  "due_date": {
+    "value": "19 Mar 2026",
+    "source_snippet": "Payment Due 19 Mar 2026"
+  },
+  "currency": {
+    "value": "CHF",
+    "source_snippet": "Total Due CHF"
+  },
+  "subtotal": {
+    "value": "21,875.00",
+    "source_snippet": "Subtotal 21,875.00"
+  },
+  "tax_amount": {
+    "value": "1,684.38",
+    "source_snippet": "VAT 7.700% 1,684.38"
+  },
+  "discount_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "shipping_amount": {
+    "value": null,
+    "source_snippet": null
+  },
+  "total_amount": {
+    "value": "23,559.38",
+    "source_snippet": "Total Due 23,559.38"
+  },
+  "line_items": [
+    {
+      "description": "Consignment 8800 — road freight",
+      "quantity": "1",
+      "unit_price": "410.00",
+      "amount": "410.00",
+      "source_snippet": "Consignment 8800 — road freight 1 410.00 410.00"
+    },
+    {
+      "description": "Consignment 8801 — road freight",
+      "quantity": "1",
+      "unit_price": "437.50",
+      "amount": "437.50",
+      "source_snippet": "Consignment 8801 — road freight 1 437.50 437.50"
+    },
+    {
+      "description": "Consignment 8802 — road freight",
+      "quantity": "1",
+      "unit_price": "465.00",
+      "amount": "465.00",
+      "source_snippet": "Consignment 8802 — road freight 1 465.00 465.00"
+    },
+    {
+      "description": "Consignment 8803 — road freight",
+      "quantity": "1",
+      "unit_price": "492.50",
+      "amount": "492.50",
+      "source_snippet": "Consignment 8803 — road freight 1 492.50 492.50"
+    },
+    {
+      "description": "Consignment 8804 — road freight",
+      "quantity": "1",
+      "unit_price": "520.00",
+      "amount": "520.00",
+      "source_snippet": "Consignment 8804 — road freight 1 520.00 520.00"
+    },
+    {
+      "description": "Consignment 8805 — road freight",
+      "quantity": "1",
+      "unit_price": "547.50",
+      "amount": "547.50",
+      "source_snippet": "Consignment 8805 — road freight 1 547.50 547.50"
+    },
+    {
+      "description": "Consignment 8806 — road freight",
+      "quantity": "1",
+      "unit_price": "575.00",
+      "amount": "575.00",
+      "source_snippet": "Consignment 8806 — road freight 1 575.00 575.00"
+    },
+    {
+      "description": "Consignment 8807 — road freight",
+      "quantity": "1",
+      "unit_price": "602.50",
+      "amount": "602.50",
+      "source_snippet": "Consignment 8807 — road freight 1 602.50 602.50"
+    },
+    {
+      "description": "Consignment 8808 — road freight",
+      "quantity": "1",
+      "unit_price": "630.00",
+      "amount": "630.00",
+      "source_snippet": "Consignment 8808 — road freight 1 630.00 630.00"
+    },
+    {
+      "description": "Consignment 8809 — road freight",
+      "quantity": "1",
+      "unit_price": "657.50",
+      "amount": "657.50",
+      "source_snippet": "Consignment 8809 — road freight 1 657.50 657.50"
+    },
+    {
+      "description": "Consignment 8810 — road freight",
+      "quantity": "1",
+      "unit_price": "685.00",
+      "amount": "685.00",
+      "source_snippet": "Consignment 8810 — road freight 1 685.00 685.00"
+    },
+    {
+      "description": "Consignment 8811 — road freight",
+      "quantity": "1",
+      "unit_price": "712.50",
+      "amount": "712.50",
+      "source_snippet": "Consignment 8811 — road freight 1 712.50 712.50"
+    },
+    {
+      "description": "Consignment 8812 — road freight",
+      "quantity": "1",
+      "unit_price": "740.00",
+      "amount": "740.00",
+      "source_snippet": "Consignment 8812 — road freight 1 740.00 740.00"
+    },
+    {
+      "description": "Consignment 8813 — road freight",
+      "quantity": "1",
+      "unit_price": "767.50",
+      "amount": "767.50",
+      "source_snippet": "Consignment 8813 — road freight 1 767.50 767.50"
+    },
+    {
+      "description": "Consignment 8814 — road freight",
+      "quantity": "1",
+      "unit_price": "795.00",
+      "amount": "795.00",
+      "source_snippet": "Consignment 8814 — road freight 1 795.00 795.00"
+    },
+    {
+      "description": "Consignment 8815 — road freight",
+      "quantity": "1",
+      "unit_price": "822.50",
+      "amount": "822.50",
+      "source_snippet": "Consignment 8815 — road freight 1 822.50 822.50"
+    },
+    {
+      "description": "Consignment 8816 — road freight",
+      "quantity": "1",
+      "unit_price": "850.00",
+      "amount": "850.00",
+      "source_snippet": "Consignment 8816 — road freight 1 850.00 850.00"
+    },
+    {
+      "description": "Consignment 8817 — road freight",
+      "quantity": "1",
+      "unit_price": "877.50",
+      "amount": "877.50",
+      "source_snippet": "Consignment 8817 — road freight 1 877.50 877.50"
+    },
+    {
+      "description": "Consignment 8818 — road freight",
+      "quantity": "1",
+      "unit_price": "905.00",
+      "amount": "905.00",
+      "source_snippet": "Consignment 8818 — road freight 1 905.00 905.00"
+    },
+    {
+      "description": "Consignment 8819 — road freight",
+      "quantity": "1",
+      "unit_price": "932.50",
+      "amount": "932.50",
+      "source_snippet": "Consignment 8819 — road freight 1 932.50 932.50"
+    },
+    {
+      "description": "Consignment 8820 — road freight",
+      "quantity": "1",
+      "unit_price": "960.00",
+      "amount": "960.00",
+      "source_snippet": "Consignment 8820 — road freight 1 960.00 960.00"
+    },
+    {
+      "description": "Consignment 8821 — road freight",
+      "quantity": "1",
+      "unit_price": "987.50",
+      "amount": "987.50",
+      "source_snippet": "Consignment 8821 — road freight 1 987.50 987.50"
+    },
+    {
+      "description": "Consignment 8822 — road freight",
+      "quantity": "1",
+      "unit_price": "1,015.00",
+      "amount": "1,015.00",
+      "source_snippet": "Consignment 8822 — road freight 1 1,015.00 1,015.00"
+    },
+    {
+      "description": "Consignment 8823 — road freight",
+      "quantity": "1",
+      "unit_price": "1,042.50",
+      "amount": "1,042.50",
+      "source_snippet": "Consignment 8823 — road freight 1 1,042.50 1,042.50"
+    },
+    {
+      "description": "Consignment 8824 — road freight",
+      "quantity": "1",
+      "unit_price": "1,070.00",
+      "amount": "1,070.00",
+      "source_snippet": "Consignment 8824 — road freight 1 1,070.00 1,070.00"
+    },
+    {
+      "description": "Consignment 8825 — road freight",
+      "quantity": "1",
+      "unit_price": "1,097.50",
+      "amount": "1,097.50",
+      "source_snippet": "Consignment 8825 — road freight 1 1,097.50 1,097.50"
+    },
+    {
+      "description": "Consignment 8826 — road freight",
+      "quantity": "1",
+      "unit_price": "1,125.00",
+      "amount": "1,125.00",
+      "source_snippet": "Consignment 8826 — road freight 1 1,125.00 1,125.00"
+    },
+    {
+      "description": "Consignment 8827 — road freight",
+      "quantity": "1",
+      "unit_price": "1,152.50",
+      "amount": "1,152.50",
+      "source_snippet": "Consignment 8827 — road freight 1 1,152.50 1,152.50"
+    }
+  ]
+}
